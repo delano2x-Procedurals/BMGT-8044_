@@ -7,6 +7,7 @@
 3. Paste screenshots D1–D7 from that project into Appendix D.
 4. Optional Delve cleanup before submit: write code descriptions; move speaker IDs to descriptors; park CAQDAS/GT codes.
 5. Growth tables: `GROWTH_TABLES_BY_GROUP.md`. Raw exports: `delve-exports/`.
+6. Nest meaning units under themes in Delve using `meaning_units_to_themes.csv` (Step 3).
 
 ## Import into Delve
 
