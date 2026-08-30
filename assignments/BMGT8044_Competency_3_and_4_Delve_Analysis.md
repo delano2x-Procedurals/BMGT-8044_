@@ -534,10 +534,40 @@ Open the *Online Picture* code page (11 snippets). The alignment DOCX already li
 Borderline: “Sometimes.” under *Just need pictures* (snip 7938873) — too thin; do not let it carry a theme.  
 Alex “I don’t ever browse” stays on the *Browsing Online* / *email/online shopper* pages as a **challenge**, not a delete.
 
-### Step 3 — Intertwine  
-Do not report 119 codes as 119 findings.  
-Drag (conceptually; then in Delve) *Online Picture* + *Just need pictures* + *On Maniquen* + *Looks – Presentation* under a parent **Pictures as substitute**.  
-Drag sizing + returns + two-size under **Unfinished fit**.  
+### Step 3 — Intertwine (group related meaning units into themes)
+
+**Yes, this is possible — and it is the required Step 3.** A meaning unit is a coded stretch of talk. A theme is a cluster of related units that share one central organizing concept (Aronson, 1994; Braun & Clarke, 2021; Percy et al., 2015). In Delve: drag related child codes under a new parent named as the theme. Do not report 119 codes as 119 findings.
+
+**How to do it in Delve (project 46372)**
+
+1. Create five new parent codes named as Themes A–E below.
+2. Drag the listed meaning-unit codes underneath the matching parent (nest `>>`).
+3. Leave speaker IDs (`Joan 66`, `Claire_Jun2014`) and method labels (`CAQDAS`, `Grounded Theory`) un-nested — those are descriptors or memos, not themes.
+4. Check Code × Transcript: if a child vanishes outside one module, write that as a caveat, not a deletion.
+5. A theme is ready when you can state it in one sentence and point to excerpts from more than one speaker.
+
+#### Meaning units grouped into themes (live codebook)
+
+| Theme (new Delve parent) | Central organizing concept | Related meaning units (your codes) | *n* | Why they belong together |
+|---|---|---|---|---|
+| **A. Pictures do the work of the missing garment** | Visualization is judged as a better *picture* of cloth and cut | `Online Picture`; `Just need pictures`; `On Maniquen`; `Looks – Presentation`; `Fashions`; `Shoogleit_ADA`; `Retailer Presentations` | 11+5+5+3+4+2+1 | All answer the complementary inquiry: how the garment is *shown* |
+| **B. Sizing is irregular; returns finish the job** | Fit cannot be closed on screen | `Online - Sizing Irregularities`; `Sizing`; `Sizing – Bigger`; `Purchase 2 sizes`; `Sizing Try at Home`; `Sizing NO Fit- Return`; `Sizing Fit YES - Keep`; `Online Issues - Returns`; `Online return Issue`; `difficult to return item`; `REturn if not liked`; `Online Return Issues/Sizing`; `Worst shopping experience` | 6+2+2+1+3+1+2+5+2+1+2+2+1 | Same workaround story: wrong size → return / order two |
+| **C. Browsing and the cart are leisure; paying is optional** | Looking is not buying | `Browsing Online`; `Shopping Cart Action`; `Shopping Cart NON-Purchases`; `Shopping Cart Purchases`; `Purchases for Ideas`; `Buyer – Inspirational Shopper`; `Buyer – Fashion Conscious`; `Buyer – Follows online Influences`; `Catalogue - No- online best`; `email/online shopper`; `Minimal Shopper` | 9+3+5+2+3+1+3+2+3+4+2 | Cart-as-changing-room and inspiration-without-purchase |
+| **D. Convenience is device, time, and delivery** | When/how the channel is used — and when delivery sours it | `When Do you Shop`; `CPU/MOBILE`; `Favorite Site Shopping`; `Sales Shopping`; `During Email/Online Time`; `Evening Shopper`; `Weekend Shopping`; `Day time Shopper`; `Traveling Shopper`; `At home`; `On the Road`; `Shopping from Home Delivery`; `Liking Delivery`; `free shipping`; `recieving fast/next day`; `How to Shop`; `Shopping for Occasion` | (When-Do nest + delivery nest) | Time, device, and fulfilment — not visualization or fit |
+| **E. Retailer vision of the 50-year-old body does not match** | Brands miss the older fashionable body | `Buyer – Clothing Vision for 50yr old Women`; `Retailer – Vision for 50 year old Women`; `Buyer – Generation Wear`; `Retailer – Generation Clothing`; `Buyer – Fashion Likes` | 1+2+2+2+2 | Generation/age-vision mismatch, not a sizing code |
+| **Park — not themes** | — | All `Claire_Jun2014` / `Joan 66` / module folders; `CAQDAS`; `Grounded Theory`; `Narrative Analysis`; `Code`; `theory`; `Codebook`; empty `Payments` children; `Sonia Bably is an irritable shopper` | — | Speaker IDs = descriptors. Method labels = memos. Zero-snippet codes stay unused |
+
+**Boundary units (sit on two themes — do not force a single parent):**
+
+| Meaning unit | Primary theme | Also feeds | Reason |
+|---|---|---|---|
+| `Buyer – Wants to go to Store to Touch Item First` | A | C | Pictures are not enough for *new* items |
+| `Favorite Site Shopping` | D | A | ASOS/River Island talk is often *about* pictures |
+| `Fashions` | A | E | Catwalk + “size 14 / 50-year-old” in the same units |
+
+**Worked cluster (one meaning unit → theme).**  
+Ola’s ASOS catwalk / three photos / thick-or-thin fabric (snip 7938909) is already coded `Online Picture` + `Fashions`. Those two units share the concept “I can judge cloth from how it is shown.” Drag both under **Theme A**. Her later line — new items still want the shop — stays as Theme A’s boundary, not a sixth theme.
+
 Filter Code × Transcript: if *On Maniquen* vanishes outside January, say so (Theme A caveat).  
 Discard reporting `Sonia Bably is an irritable shopper` as a theme; it is a memo on Sonia (`SUB to SONIA` in the description — one of the few descriptions filled).
 
