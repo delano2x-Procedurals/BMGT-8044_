@@ -3,9 +3,10 @@
 ## What to submit
 
 1. Open `BMGT8044_Competency_3_and_4_Delve_Analysis.docx` (Word) or the `.md` source.
-2. Replace every **reconstructed** excerpt with a live Delve snippet ID, speaker, and module from *your* project.
-3. Paste screenshots D1–D7 into Appendix D (shot list is in the paper).
-4. Keep the **tables of growth** under each group; a copy-out file is `GROWTH_TABLES_BY_GROUP.md`.
+2. Excerpts are now **live snippet URLs** from project 46372 (30 August 2026 exports).
+3. Paste screenshots D1–D7 from that project into Appendix D.
+4. Optional Delve cleanup before submit: write code descriptions; move speaker IDs to descriptors; park CAQDAS/GT codes.
+5. Growth tables: `GROWTH_TABLES_BY_GROUP.md`. Raw exports: `delve-exports/`.
 
 ## Import into Delve
 

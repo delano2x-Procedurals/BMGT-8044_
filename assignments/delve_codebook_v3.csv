@@ -1,19 +1,120 @@
-theme_id,theme_name,code_id,code_name,definition,inclusion,exclusion,inquiry
-T1,Tactile gap,C1.1,Cannot-feel,Talk about missing hand or fabric knowledge when shopping online,Mentions touch fabric feel pinch cloth hand quality-by-touch,General website complaints with no sensory content,Central
-T1,Tactile gap,C1.2,Quality doubt,Suspected cheapness pilling sheerness or poor make inferred from the screen,Quality inferences from images or past deliveries,Price complaints with no quality inference,Central
-T1,Tactile gap,C1.3,Drape/weight,How a garment will hang move or weigh on a body,Weight drape hang movement of cloth,Pure color talk,Central
-T2,Conditional visualization,C2.1,Zoom/detail,Close-up stitch weave lining or fabric detail tools,Zoom enlarge close-up weave stitch lining,360 video or spin views,Complementary
-T2,Conditional visualization,C2.2,Motion/drape view,Video spin or interactive movement including Padilla-Chantler type stimulus,Moving image interactive object shoogle spin video,Still enlargement only,Complementary
-T2,Conditional visualization,C2.3,Color fidelity,Screen color versus real-world color,Color mismatch lighting on screen dye,In-store lighting talk,Complementary
-T2,Conditional visualization,C2.4,Tool skepticism,Looks good but still not enough; calibrated remainder of doubt,Praise plus leftover uncertainty; not enough,Total rejection of online shopping,Complementary
-T3,Fit and the digital body,C3.1,Size inconsistency,Size labels do not travel across brands,Size 12 vs 14; charts fail,Body-shame talk with no purchase link,Central
-T3,Fit and the digital body,C3.2,Model/mannequin mismatch,Sample body is not my body,Hanger body model shape mannequin,Aesthetic comments on models with no fit claim,Central
-T3,Fit and the digital body,C3.3,Try-on hunger,Need to wear it or use the store as a fitting room,Try on order two sizes inspect in store,General high-street preference with no fit reason,Central
-T4,Browse-pleasure / buy-caution,C4.1,Leisure browsing,Looking as entertainment or inspiration,Lose an hour looking idea shopping,Purchase-decision talk,Central
-T4,Browse-pleasure / buy-caution,C4.2,Convenience,Time delivery hours childcare work,Kids in bed late night delivery,Price-only talk,Central
-T4,Browse-pleasure / buy-caution,C4.3,Purchase hesitation,Cart wait abandon think-about-it,Not ready to pay; delayed buy,Technical checkout failures,Central
-T5,Trust assemblage,C5.1,Photo authenticity,Cropped filtered too-styled mannequin tricks,Fake real styled cropped,Visualization feature requests (code in T2),Complementary
-T5,Trust assemblage,C5.2,Reviews as proxy touch,Other women’s fit or fabric comments as evidence,Reviews that mention fit fabric pills,Star ratings with no content,Central
-T5,Trust assemblage,C5.3,Brand as insurance,Known retailer reduces the bet,I’ll risk it on a known name,Loyalty talk with no risk content,Central
-T5,Trust assemblage,C5.4,Returns as safety net,Returns make the channel usable and also exhausting,Send it back; return labor,Delivery-logistics complaints only,Central
-PARK,Parked off-inquiry,P0,Parked,Interesting but off-question talk stored for re-evaluation,Moderator logistics; navigation gripes; non-shopping stories,Do not delete; do not theme,Neither
+order,nest,code_name,n_snippets,description,url
+1.0,>,Buyer,1.0,,https://app.delvetool.com/projects/46372/codes/1688212
+2.0,>>, Buyer - Generation Wear,2.0,,https://app.delvetool.com/projects/46372/codes/1688224
+3.0,>>,Buyer - Clothing Vision for 50yr old Women,1.0,,https://app.delvetool.com/projects/46372/codes/1688222
+4.0,>>,Buyer - Fashion Conscious,3.0,,https://app.delvetool.com/projects/46372/codes/1688221
+5.0,>>,Buyer - Inspirational Shopper,1.0,,https://app.delvetool.com/projects/46372/codes/1688220
+6.0,>>,Buyer - Not an Avidt Shopper or Care much,1.0,,https://app.delvetool.com/projects/46372/codes/1688219
+7.0,>>,Buyer - Local Shopping Likes,1.0,,https://app.delvetool.com/projects/46372/codes/1688218
+8.0,>>,Buyer - Fashion Likes,2.0,,https://app.delvetool.com/projects/46372/codes/1688217
+9.0,>>,Buyer- FRugality of Spending,1.0,,https://app.delvetool.com/projects/46372/codes/1688216
+10.0,>>,Buyer - Wants to go to Store to Touch Item First.,2.0,,https://app.delvetool.com/projects/46372/codes/1688215
+11.0,>>,Buyer - Find it hard to shop onLine,2.0,,https://app.delvetool.com/projects/46372/codes/1688214
+12.0,>>,Buyer - Seeking Designer fof Original Clothing,1.0,,https://app.delvetool.com/projects/46372/codes/1688213
+13.0,>>,Buyer type - Rare Online Shopper-But will repeat purchase,1.0,,https://app.delvetool.com/projects/46372/codes/1688208
+14.0,>>,Buyer - Follows online Influences,2.0,,https://app.delvetool.com/projects/46372/codes/1688210
+15.0,>>,Buyer - Search out Product,2.0,,https://app.delvetool.com/projects/46372/codes/1688211
+16.0,>,Retailer,0.0,,https://app.delvetool.com/projects/46372/codes/1688205
+17.0,>>,Retailer - Generation Clothing,2.0,,https://app.delvetool.com/projects/46372/codes/1688225
+18.0,>>,Retailer - Vision for 50 year old Women,2.0,,https://app.delvetool.com/projects/46372/codes/1688223
+19.0,>>,Retailer Presentations,1.0,,https://app.delvetool.com/projects/46372/codes/1688207
+20.0,>>,Retailer Merchendisizing Expectations,0.0,,https://app.delvetool.com/projects/46372/codes/1688206
+21.0,>>,Better Retailers for Online Service,1.0,,https://app.delvetool.com/projects/46372/codes/1688197
+22.0,>>,Retailers Similar,0.0,,https://app.delvetool.com/projects/46372/codes/1688198
+23.0,>>,Retailers Below Average,0.0,,https://app.delvetool.com/projects/46372/codes/1688199
+24.0,>>,Retailer Colors Best,0.0,,https://app.delvetool.com/projects/46372/codes/1688200
+25.0,>>,Retailers Sizing best,0.0,,https://app.delvetool.com/projects/46372/codes/1688201
+26.0,>>,Retailer Types,0.0,,https://app.delvetool.com/projects/46372/codes/1688203
+27.0,>>,Retailers REturn Best,0.0,,https://app.delvetool.com/projects/46372/codes/1688202
+28.0,>>,Retailer Issues,0.0,,https://app.delvetool.com/projects/46372/codes/1688204
+29.0,>,Just need pictures,5.0,,https://app.delvetool.com/projects/46372/codes/1688196
+30.0,>, Online return Issue,2.0,,https://app.delvetool.com/projects/46372/codes/1688093
+31.0,>,difficult to return item,1.0,,https://app.delvetool.com/projects/46372/codes/1688092
+32.0,>,Worst shopping experience,1.0,,https://app.delvetool.com/projects/46372/codes/1688091
+33.0,>,How to Shop,1.0,,https://app.delvetool.com/projects/46372/codes/1684728
+34.0,>>,CPU/MOBILE,2.0,,https://app.delvetool.com/projects/46372/codes/1684729
+35.0,>,Payments,0.0,,https://app.delvetool.com/projects/46372/codes/1684700
+36.0,>>, CreditCard,0.0,,https://app.delvetool.com/projects/46372/codes/1684704
+37.0,>>, Pay Pal,1.0,,https://app.delvetool.com/projects/46372/codes/1684703
+38.0,>>,CAsh,0.0,,https://app.delvetool.com/projects/46372/codes/1684702
+39.0,>>,Apple Pay,0.0,,https://app.delvetool.com/projects/46372/codes/1684701
+40.0,>,Shopping Cart Action,3.0,,https://app.delvetool.com/projects/46372/codes/1684674
+41.0,>>,Shopping from Home Delivery,4.0,,https://app.delvetool.com/projects/46372/codes/1688086
+42.0,>>,free shipping,3.0,,https://app.delvetool.com/projects/46372/codes/1688088
+43.0,>>,Liking Delivery,4.0,,https://app.delvetool.com/projects/46372/codes/1688087
+44.0,>>,Shopping Cart NON-Purchases,5.0,,https://app.delvetool.com/projects/46372/codes/1684676
+45.0,>>,Shopping Cart Purchases,2.0,,https://app.delvetool.com/projects/46372/codes/1684675
+46.0,>,Catalogue Shopping,1.0,,https://app.delvetool.com/projects/46372/codes/1684658
+47.0,>>,recieving fast/next day,2.0,,https://app.delvetool.com/projects/46372/codes/1688090
+48.0,>>,Fashions,4.0,,https://app.delvetool.com/projects/46372/codes/1688083
+49.0,>>,REturn if not liked,2.0,,https://app.delvetool.com/projects/46372/codes/1688089
+50.0,>>,Catalogue - No- online best,3.0,,https://app.delvetool.com/projects/46372/codes/1684660
+51.0,>>,CAtalogue - Yes,0.0,,https://app.delvetool.com/projects/46372/codes/1684659
+52.0,>,Presented Items,0.0,,https://app.delvetool.com/projects/46372/codes/1684653
+53.0,>>,Sizing Try at Home,3.0,,https://app.delvetool.com/projects/46372/codes/1684722
+54.0,>>,On Maniquen,5.0,,https://app.delvetool.com/projects/46372/codes/1684654
+55.0,>>,Online Picture,11.0,,https://app.delvetool.com/projects/46372/codes/1684655
+56.0,>>>,Looks - Presentation,3.0,,https://app.delvetool.com/projects/46372/codes/1684720
+57.0,>, When Do you Shop,1.0,,https://app.delvetool.com/projects/46372/codes/1684559
+58.0,>>,Sizing - Bigger,2.0,,https://app.delvetool.com/projects/46372/codes/1684725
+59.0,>>,Purchase 2 sizes,1.0,,https://app.delvetool.com/projects/46372/codes/1684726
+60.0,>>,Shopping for Occasion,1.0,,https://app.delvetool.com/projects/46372/codes/1684672
+61.0,>>,Favorite Site Shopping,8.0,,https://app.delvetool.com/projects/46372/codes/1684652
+62.0,>>,Weekend Shopping,2.0,,https://app.delvetool.com/projects/46372/codes/1684651
+63.0,>>,Sales Shopping,5.0,,https://app.delvetool.com/projects/46372/codes/1684612
+64.0,>>,During Email/Online Time,4.0,,https://app.delvetool.com/projects/46372/codes/1684562
+65.0,>>,Day time Shopper,1.0,,https://app.delvetool.com/projects/46372/codes/1684564
+66.0,>>,Evening Shopper,2.0,,https://app.delvetool.com/projects/46372/codes/1684566
+67.0,>>,Traveling Shopper,2.0,,https://app.delvetool.com/projects/46372/codes/1684567
+68.0,>>,At home,2.0,,https://app.delvetool.com/projects/46372/codes/1684560
+69.0,>>,On the Road,2.0,,https://app.delvetool.com/projects/46372/codes/1684561
+70.0,>,Online - Sizing Irregularities,6.0,,https://app.delvetool.com/projects/46372/codes/1684558
+71.0,>,Sizing,2.0,,https://app.delvetool.com/projects/46372/codes/1684678
+72.0,>>,Sizing NO Fit- Return,1.0,,https://app.delvetool.com/projects/46372/codes/1684680
+73.0,>>,Sizing Fit YES - Keep,2.0,,https://app.delvetool.com/projects/46372/codes/1684679
+74.0,>, Online Issues - Returns,5.0,,https://app.delvetool.com/projects/46372/codes/1684557
+75.0,>,Participants,0.0,OV of Consumer_Focus Group_Shopping (4 In all),https://app.delvetool.com/projects/46372/codes/1682386
+76.0,>>,Types of Shopping,1.0,,https://app.delvetool.com/projects/46372/codes/1684551
+77.0,>>>,Online Return Issues/Sizing,2.0,,https://app.delvetool.com/projects/46372/codes/1684556
+78.0,>>>, Browsing Online,9.0,,https://app.delvetool.com/projects/46372/codes/1684555
+79.0,>>>,Live Shopper,3.0,,https://app.delvetool.com/projects/46372/codes/1684554
+80.0,>>>,Minimal Shopper,2.0,,https://app.delvetool.com/projects/46372/codes/1684553
+81.0,>>>,SHOPPERS:browse professionally & personally,1.0,,https://app.delvetool.com/projects/46372/codes/1684552
+82.0,>>>,email/online shopper,4.0,,https://app.delvetool.com/projects/46372/codes/1684549
+83.0,>>>,Personal Shopper,1.0,,https://app.delvetool.com/projects/46372/codes/1684548
+84.0,>>>,Weekly Shopping,1.0,,https://app.delvetool.com/projects/46372/codes/1684547
+85.0,>>>,Purchases for Ideas,3.0,,https://app.delvetool.com/projects/46372/codes/1684550
+86.0,>>, Shoogleit_ADA,2.0,,https://app.delvetool.com/projects/46372/codes/1682390
+87.0,>>,Jun 2014 - Edinburgh,1.0,,https://app.delvetool.com/projects/46372/codes/1682387
+88.0,>>>,Daily Shopping,0.0,,https://app.delvetool.com/projects/46372/codes/1684546
+89.0,>>>,M - Moderator_Jun2014,2.0,,https://app.delvetool.com/projects/46372/codes/1682408
+90.0,>>>,Claire_Jun2014,6.0,,https://app.delvetool.com/projects/46372/codes/1682407
+91.0,>>>,Lindsey_Jun2014,7.0,,https://app.delvetool.com/projects/46372/codes/1682406
+92.0,>>>,Laura_Jun2014,7.0,,https://app.delvetool.com/projects/46372/codes/1682405
+93.0,>>>,Alex_Jun2014,2.0,,https://app.delvetool.com/projects/46372/codes/1682404
+94.0,>>>,Piotr_Jun2014,5.0,,https://app.delvetool.com/projects/46372/codes/1682403
+95.0,>>>,Ola_Jun2014,3.0,,https://app.delvetool.com/projects/46372/codes/1682402
+96.0,>>,Jul 2014 - Manchester,1.0,,https://app.delvetool.com/projects/46372/codes/1682389
+97.0,>>>,PP -  Moderator_Jul2014,0.0,,https://app.delvetool.com/projects/46372/codes/1682409
+98.0,>>>,Chantal (34.2)_Jul2014,4.0,,https://app.delvetool.com/projects/46372/codes/1682413
+99.0,>>>,Chris (61.7)_Jul2014,3.0,,https://app.delvetool.com/projects/46372/codes/1682421
+100.0,>>>,Dionne (28.5)_Jul2014,5.0,,https://app.delvetool.com/projects/46372/codes/1682418
+101.0,>>>,Karen (51.3)_Jul2014,7.0,,https://app.delvetool.com/projects/46372/codes/1682414
+102.0,>>>,Laura (44.6)_Jul2014,3.0,,https://app.delvetool.com/projects/46372/codes/1682419
+103.0,>>>,Sonia (32.4)_Jul2014,4.0,,https://app.delvetool.com/projects/46372/codes/1682417
+104.0,>>>,Sonia Bably is an irritable shopper,2.0,SUB to SONIA,https://app.delvetool.com/projects/46372/codes/1688084
+105.0,>>,Jan 2015 -  Manchester,1.0,,https://app.delvetool.com/projects/46372/codes/1682388
+106.0,>>>, Narrator - PP ,0.0,,https://app.delvetool.com/projects/46372/codes/1682393
+107.0,>>>,C -Chantelle - 25,5.0,,https://app.delvetool.com/projects/46372/codes/1682394
+108.0,>>>,E -  Elaine - 55,11.0,,https://app.delvetool.com/projects/46372/codes/1682399
+109.0,>>>,J - Joan 66,14.0,,https://app.delvetool.com/projects/46372/codes/1682395
+110.0,>>>,R - Rosie - 30,12.0,,https://app.delvetool.com/projects/46372/codes/1682398
+111.0,>>>,M1 -  Michelle 30,13.0,,https://app.delvetool.com/projects/46372/codes/1682396
+112.0,>>>,M2 - Michelle 36,6.0,,https://app.delvetool.com/projects/46372/codes/1682397
+113.0,>,Codebook,1.0,,https://app.delvetool.com/projects/46372/codes/1680608
+114.0,>,Narrative Analysis,3.0,,https://app.delvetool.com/projects/46372/codes/1680607
+115.0,>, Qualitative Content Analysis,0.0,,https://app.delvetool.com/projects/46372/codes/1680606
+116.0,>, Code,3.0,,https://app.delvetool.com/projects/46372/codes/1680605
+117.0,>,CAQDAS,5.0,,https://app.delvetool.com/projects/46372/codes/1680604
+118.0,>, theory,1.0,,https://app.delvetool.com/projects/46372/codes/1680603
+119.0,>, Grounded Theory,2.0,,https://app.delvetool.com/projects/46372/codes/1680602

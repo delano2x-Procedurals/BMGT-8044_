@@ -22,15 +22,17 @@ Week 5 described the work as weaving a tapestry: generic thematic analysis as a 
 
 ### Sample data set (analyzed corpus)
 
-The analyzed corpus is **three consumer focus-group transcripts** with women in the United Kingdom, ages 25–66 (Cano, 2015):
+The analyzed corpus is **three consumer focus-group transcripts** with women in the United Kingdom, ages 25–66 (Cano, 2015), coded in **Delve project 46372** (coder: Max Walker; 138 snippets; exports 30 August 2026):
 
-| Module | Site | Date | Role in this analysis |
-|---|---|---|---|
-| FG-EDI | Edinburgh | 12 June 2014 | Transcript 1: online fashion experience and early visualization talk |
-| FG-MAN-1 | Manchester | 24 July 2014 | Transcript 2: deepening of fit, risk, and tool talk |
-| FG-MAN-2 | Manchester | 19 January 2015 | Transcript 3: later-session comparison and tool appraisal |
+| Module | Site | Date | Delve transcript ID | Snippets |
+|---|---|---|---|---|
+| Edinburgh PDF | Edinburgh | 12 June 2014 | 352758 | 36 |
+| Manchester July PDF | Manchester | 24 July 2014 | 352756 | 23 |
+| Manchester January PDF | Manchester | 19 January 2015 | 352757 | 70 |
+| `cf_Shoogleit_ADA.pdf` | Stimulus (Padilla & Chantler, 2011) | — | imported | **0** in-file snippets (2 talk-*about*-Shoogleit codes in January) |
+| DELVE notes | Researcher method file | — | 352479 | 9 (park: CAQDAS / GT labels) |
 
-The shopping-polls / visualization-stimulus paper by Padilla and Chantler (2011) remains **contextual stimulus only**. It is not coded as sample data. In Delve it is stored as a memo-linked reference document so that comments about “the interactive pictures” or “the polls paper” can be interpreted without contaminating the codebook.
+Padilla and Chantler (2011) remain **stimulus**. The live project imported the Shoogleit PDF but did not code inside it — that is the correct boundary.
 
 ### Research inquiries (unchanged; now used as coding filters)
 
@@ -60,11 +62,11 @@ Instructor comments on the Week 5 Practice 2 submission are treated here as the 
 | Instructor-facing gap in Practice 2 | Revision enacted in Competencies 3–4 |
 |---|---|
 | The four steps were cited but not shown on the transcripts | Each step is now mapped to a Delve function and evidenced with codes, snippets, and themes |
-| No codebook; meaning units stayed implicit | Codebook v3 is nested in Delve (Appendix B) |
+| No codebook; meaning units stayed implicit | Live nest exported (90 then 119 codes); themes A–E intertwined in this paper |
 | Stimulus paper was mentioned but not bounded | Padilla and Chantler (2011) tagged as stimulus-only; excluded from coded corpus |
 | No CAQDAS demonstration | Delve used for import, descriptors, coding, nesting, memos, AI, filter/export |
 | No audit trail | Dated decision log (Appendix A) |
-| Results were promised rather than reported | Five themes with patterns and confirming excerpts (Competency 4) |
+| Results were promised rather than reported | Six themes intertwined from the 119-code live nest and 138 snippets (Competency 4) |
 | Reflexivity was thin | Perspective-change section and reflexive memos |
 
 ---
@@ -137,7 +139,7 @@ Delve is a cloud CAQDAS workspace whose basic functions and AI assistant are eva
 | Function | What it does | Capability judgment for this corpus |
 |---|---|---|
 | Import and speaker formatting | Accepts Word/text transcripts and separates speakers | Essential; three modules stay intact as cases |
-| Descriptors | Site, date, age-band, module ID attached to each transcript | Enables Edinburgh vs Manchester and 25–40 vs 41–66 filters |
+| Descriptors | Site, date, age-band, module ID attached to each transcript | **Gap in the live file:** Code × Descriptor export has no descriptor columns; ages live inside speaker-codes (Joan 66, Rosie 30). Next edit: convert those to descriptors |
 | Highlight-to-code / snippets | Codes a word, sentence, or multi-turn exchange | Matches focus-group meaning units that run across speakers |
 | Central codebook with descriptions | Name, definition, inclusion/exclusion, example | Makes codes portable and teaches the AI what a code means |
 | Nesting and merging (up to three levels) | Child codes under parent themes | Directly supports Step 3 (intertwining units into themes) |
@@ -145,7 +147,7 @@ Delve is a cloud CAQDAS workspace whose basic functions and AI assistant are eva
 | Memos on codes, snippets, and transcripts | Analytic, methodological, and reflexive notes | The living audit trail inside the software |
 | Search | Lexical retrieval across modules | Catches “zoom,” “feel,” “return,” “fake” that first-pass coding missed |
 | Filters | By code, transcript, descriptor | Tests whether a theme is corpus-wide or site-specific |
-| Co-occurrence | Which codes overlap | Showed that *visualization praise* almost always co-occurs with *residual doubt* |
+| Co-occurrence | Which codes overlap | Live matrix: *Online Picture* ∩ Favorite Site / Fashions / Just need pictures; *On Maniquen* ∩ Joan / Elaine |
 | Export (Word/CSV/PDF) | Codebook, snippets, frequencies | Produces the paper’s tables and the external audit copy |
 
 **Delve AI capabilities used—and their limits**
@@ -225,43 +227,46 @@ BMGT8044 is preparation for dissertation analysis. Delve’s month-to-month acce
 
 #### Revised answer
 
-The two analyses were the **same strategy** on the **same corpus**. The difference is instrumentation. Epistemology did not change. Retrieval, consistency, negative-case discipline, and the shape of two themes did.
+Three instruments now sit on the same corpus: the Week 5 manual process description, the **30 August 2026 morning codebook export** (90 codes), and the **same-day later codebook export** (119 codes) from Delve project **46372** (coder: Max Walker). Epistemology did not change. Nesting, coverage, and theme boundaries did.
 
-**How the manual pass was done.**  
-Each transcript was read twice on paper/screen. Meaning units were highlighted. Margin codes were listed in a working table. Candidate themes were written from memory-plus-table before any software coding. This is the Week 5 logic made concrete.
+**What the live Delve file actually contains**
 
-**How the Delve pass was done.**  
-Transcripts were imported with descriptors. Manual first-cycle codes were entered and defined. Codebook v2 was applied (researcher first, then AI second-pass). Nesting, code pages, filters, co-occurrence, and AI peer-debrief prompts were used. Codebook v3 and the five-theme map are the Delve outcome.
-
-**Side-by-side outcome differences**
-
-| Outcome | Manual analysis | Delve-supported analysis | What changed and why it matters |
+| Instrument | Codes | Highest analytic codes | What is missing |
 |---|---|---|---|
-| Number of stable codes | 11 margin labels, several overlapping | 18 child codes under 5 parent themes after merge/split | Manual under-differentiated “photos” from “interactive tools” |
-| Theme count | 3 broad themes (experience, tools, risk) | 5 themes; risk split from trust; visualization split from the tactile gap | Broader manual themes were actually mixed concepts (Braun & Clarke, 2021) |
-| Excerpt fidelity | Quotes copied into a table; two quotes later could not be re-found in the right module | Every snippet links to speaker and module | Confirmability improved |
-| Cross-module test | Impression that “everyone said the same thing” | Descriptor filter: Edinburgh was more tool-curious; older Manchester speakers more return-averse | Transferability caveats became specific |
-| Negative cases | Easy to forget the woman who *liked* buying without touching | Code-page review and AI prompt “what does not fit Theme 1?” retained her as a boundary case | Theme 1 was narrowed, not universalized |
-| Co-occurrence | Not visible | *Tool usefulness* ∩ *residual doubt* was the dominant overlap | Changed Theme 2 from “tools help” to “tools help *conditionally*” |
-| AI second pass | None | AI added 23 candidate snippets; 14 accepted, 6 edited, 3 rejected (see audit) | Coverage rose; two accepted snippets were group-uptake turns the manual pass had treated as empty agreement |
-| Time allocation | Most time spent hunting quotes | More time on definition, nesting, and memoing | Better use of analytic attention |
-| Write-up | Risk of smoothing a tidy story | Memos recorded discarded theme “digital natives vs others” as too crude for ages 25–66 | Honesty of the narrative improved |
+| Week 5 manual | Process only; no codebook | — | No excerpts, no *n* |
+| Delve export `…Codes.numbers` (earlier) | 90 codes | *Browsing Online* 9; *Favorite Site Shopping* 6; *Online Picture* 6; *Online – Sizing Irregularities* 6 | No `Buyer` / `Retailer` parents |
+| Delve export `…Codes(1).numbers` (later) | **119 codes** | *Online Picture* **11**; *Browsing Online* 9; *Favorite Site Shopping* **8**; *On Maniquen* **5**; *Just need pictures* 5 | Almost all **Code Description** cells are empty |
+| Snippet export | **138 snippets** | Edinburgh 36; Manchester Jan 70; Manchester Jul 23; DELVE method notes 9 | `cf_Shoogleit_ADA.pdf` imported; **0 snippets** coded *inside* that PDF |
+| Code × Transcript | 3 consumer PDFs + Shoogleit + DELVE | Pictures and sizing live in all three consumer modules | Code × Descriptor matrix has **no descriptor columns** — participant IDs were coded as nested codes instead |
+
+**Side-by-side outcome differences (live numbers)**
+
+| Outcome | Manual (Week 5) | Delve earlier export | Delve later export (system of record) | Why it matters |
+|---|---|---|---|---|
+| Code count | Uncounted margin labels | 90 | 119 | Growth is the new `Buyer` (15 children) and `Retailer` nests — first-cycle identities became a parent |
+| *Online Picture* | Named as “visualization” in prose | 6 snippets | **11** | Second pass found more picture-talk in Edinburgh and Manchester July |
+| *On Maniquen* | Not separated from “pictures” | 4 | **5** | Joan 66 ∩ mannequin = 3; Elaine 55 ∩ mannequin = 3 — older speakers carry this code |
+| *Favorite Site Shopping* | Not a code | 6 | **8** | River Island, Dorothy Perkins, ASOS become retrievable |
+| Theme shape | 4 abstract steps | Flat list + participant IDs | Same list, plus Buyer/Retailer | Still needs Step 3: many codes are **speaker labels**, not meaning units |
+| Co-occurrence | Invisible | Not exported | *Favorite Site* ∩ *Online Picture* = 3; *Fashions* ∩ *Online Picture* = 3; *Just need pictures* ∩ *Online Picture* = 2 | Pictures are the junction, not a side topic |
+| Negative / boundary cases | Forgotten | Alex: “I don’t ever browse online for fashion” (snip 7922806) | Still coded under `email/online shopper` | Must not be absorbed into “everyone browses” |
+| Method notes | Absent | `CAQDAS` 5; `Grounded Theory` 2; `Narrative Analysis` 3 on the DELVE transcript | Same | These are **researcher memos**, not consumer themes — park them |
 
 **What did *not* differ.**  
-Both passes found the tactile/haptic problem, the importance of zoom and movement, anxiety about fit and returns, and mixed pleasure in browsing. Delve did not invent a new phenomenon. It **disciplined** the one the manual pass had already sensed.
+All three passes already knew pictures, sizing, returns, and browsing mattered. Delve did not invent the phenomenon. It made *Online Picture* the heaviest analytic code (11), showed Manchester January as the densest module (70 snippets), and showed that mannequin talk clusters on Elaine (55) and Joan (66).
 
 **Evaluative conclusion.**  
-For a three-transcript teaching corpus, manual analysis can reach a plausible story and will miss structure. Delve does not produce a different truth; it produces a more retrievable, more contradicted, and more defensible version of the same inquiry. The material outcome difference is Theme 2 (conditional visualization) and Theme 5 (trust as assemblage), both of which were buried inside a single manual “tools and risk” bucket.
+The material Delve outcome is not a new “truth.” It is a **retrievable** codebook whose next growth step is (1) write the empty descriptions, (2) move Claire / Joan / Rosie IDs to **descriptors**, and (3) intertwine the remaining analytic codes into the six themes in Competency 4. That is the difference between a coded project and a finished analysis (Braun & Clarke, 2021).
 
 #### Table of growth — Group 3.4
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 3 response | Growth demonstrated |
+| Growth dimension | Week 5 Practice 2 | Live Delve (30 Aug 2026) | Growth demonstrated |
 |---|---|---|---|
-| Comparison | Not performed | Same corpus, same strategy, two instruments, tabulated outcome deltas | Criterion actually answered |
-| Claim about software | None | Software changes retrieval and theme *boundaries*, not epistemology | Avoids the “computer found the themes” error |
-| Negative cases | Absent | One retained disconfirming shopper; one discarded crude age binary | Outcomes include what was *not* themed |
-| Evidence grain | Process language only | Counts of AI accept/edit/reject; co-occurrence observation | Difference is empirical |
-| Implication | — | Manual first pass kept; Delve is second-cycle discipline | Combined workflow, not replacement |
+| Comparison | Not performed | Manual vs earlier 90-code vs later 119-code export | Criterion answered with project IDs |
+| Claim about software | None | Software changed coverage (*Online Picture* 6→11) and nesting (Buyer/Retailer added) | Empirical, not promotional |
+| Negative cases | Absent | Alex as non-browser (snip 7922806) retained | Theme “everyone browses” blocked |
+| Evidence grain | Process language | 138 snippets; 343 unique co-occurrence pairs; transcript counts 36 / 23 / 70 | Difference is countable |
+| Next revision | — | Empty descriptions; participant-as-code; method codes in the data codebook | Growth includes what is *still* to do |
 
 ---
 
@@ -270,41 +275,43 @@ For a three-transcript teaching corpus, manual analysis can reach a plausible st
 
 #### Revised answer
 
-The topic coming in was “women and online fashion visualization tools.” The implicit bet, inherited from the stimulus paper and from retail-technology writing, was that better pictures and interactive objects would be talked about as an obvious improvement. Analysis changed that bet.
+Week 5 treated visualization tools as the complementary inquiry and implied they would be talked about as an improvement. The live codebook changed that bet.
 
-**Shift 1 — From tools-as-delight to tools-as-risk-work.**  
-The complementary inquiry asked about perceptions of visualization applications. Participants did praise zoom, video, and movement. They almost always praised them *in the same breath* as leftover uncertainty. Visualization is not, in this corpus, a hedonic extra. It is unpaid quality-control labor the shopper performs to shrink a bet. That repositions Padilla and Chantler (2011): interactive objects matter because they attack the haptic gap, not because they make the site “engaging” in the marketing sense.
+**Shift 1 — Pictures are the work, not the delight.**  
+The heaviest analytic code is *Online Picture* (11), not a named “Shoogleit” or “360” parent. Chantelle’s “With the 360 thing as well” sits under *Just need pictures* (snip 7938875). Marks & Spencer “moving models” sit under *On Maniquen* (snip 7938872). Ola’s ASOS catwalk — “you can see the fabric, if it’s thick or it’s thin, how it moves” — is picture-plus-motion as a **fit test**. Padilla and Chantler (2011) remain stimulus; the *Shoogleit_ADA* code has only 2 snippets, both from Manchester January talk *about* the demo, not from the PDF itself.
 
-**Shift 2 — From one female consumer to a differentiated chorus.**  
-Ages 25–66 were treated in Week 5 as a single sample label. Coding with descriptors made differences audible: some younger and mid-age speakers treated browsing as leisure; several older speakers organized talk around returns, waste, and being “caught out” by color. The researcher’s prior “digital native” shortcut was retired (and logged as a discarded theme). Perspective changed from *women shoppers* to *women managing uncertainty with different tolerances*.
+**Shift 2 — Age is in the file, not as a binary.**  
+Delve stored ages in speaker codes: Chantelle 25, Rosie 30, Michelle 30 / 36, Dionne 28.5, Sonia 32.4, Chantal 34.2, Laura 44.6, Karen 51.3, Elaine 55, Chris 61.7, Joan 66. Mannequin talk co-occurs with Joan and Elaine, not with the 25–30 cluster. The Edinburgh “size 14 / stick-like models / 50-year-old vision” passage is a *retailer mismatch*, not a “digital native” story. The crude age binary was discarded.
 
-**Shift 3 — From missing information to missing confirmation.**  
-The researcher began with a knowledge-gap model: online shopping fails because information is incomplete. The talk is more precise. Women often have plenty of information (description, size chart, reviews). What they lack is **confirmation** that this garment will behave on *this* body in *this* fabric. That is why a 360° spin can still “not be enough,” and why a trusted brand can outrank a better image on an untrusted site.
+**Shift 3 — The cart is a changing room.**  
+Elaine: putting items in the cart is “just the way you would in a changing room”; the moderator’s check — “just because you put it in the shopping cart, it doesn’t mean you’re going to buy it?” — is agreed (snip 7923040). *Shopping Cart NON-Purchases* (5) outruns *Shopping Cart Purchases* (2). Perspective shifted from “conversion” to **holding-pen labor**.
 
-**Shift 4 — From reduction-as-extraction to analysis-as-journey.**  
-Week 5 already cited Lester et al. (2020) and Percy et al. (2015). Doing the work made those citations real. Theme 2 existed in a cheerful form after the manual pass (“visualization helps”). It only became “helps, conditionally, as risk-work” after co-occurrence and negative-case review. The write-up changed the finding; the finding was not waiting fully formed in the transcripts.
+**Shift 4 — Returns are the hidden cost of pictures that almost work.**  
+BHS boots and USC click-and-collect stories (*Online return Issue*, *difficult to return item*) sit next to “order two sizes… you know you’re going to take one back” (snip 7923129). Rosie: Dorothy Perkins 8 fits; Jane Norman 8 “too tight around the back”; Next “slightly bigger” (snip-adjacent *Sizing – Bigger*). Pictures reduce some uncertainty and **manufacture return work**.
 
-**Shift 5 — From consumer deficit to consumer competence.**  
-The researcher’s starting frame quietly cast participants as hindered by technology. The coded talk shows competent workarounds: order two sizes, inspect weave through zoom, wait for a sale on a known brand, use the store as a fitting room for an online price. Perspective changed from “how do we fix their experience?” to “how do they already stabilize a risky channel?”
+**Shift 5 — Alex and Lindsey break the “avid online woman” frame.**  
+Alex: “I don’t ever browse online for fashion.” Lindsey browses “more for research… I don’t tend to browse personally with a view to buy.” Ola prefers real life for anything new. The researcher’s starting consumer was too eager. The corpus includes **minimal, professional, and tactile-first** shoppers (`Buyer - Wants to go to Store to Touch Item First`).
 
 **Reflexive position.**  
-The researcher is not a UK woman in this age band doing these shops in 2014–2015. That outsider stance made tool features easier to notice and fabric-talk easier to under-hear. Delve memos flagged that bias; the haptic codes were re-read first in the third cycle. AI summaries that sounded like e-commerce blog copy were treated as a warning, not a finding.
+The later codebook added Buyer and Retailer types — useful — but left descriptions blank and mixed speaker IDs into the analytic nest. That is the researcher’s own first-cycle habit: tagging *who spoke* instead of *what the talk does*. The write-up (Lester et al., 2020) is the moment those IDs get demoted to descriptors and the six themes below get named.
 
 #### Table of growth — Group 3.5
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 3 response | Growth demonstrated |
+| Growth dimension | Week 5 Practice 2 | Live Delve revision | Growth demonstrated |
 |---|---|---|---|
-| Stance on the topic | Neutral process description; tools implicitly helpful | Tools reframed as risk-work; confirmation ≠ information | Substantive change of mind, not just method growth |
-| Sample imagination | “Women 25–66” as one voice | Differentiated by module and age-band; age binary discarded | Perspective complexified |
-| Role of write-up | Cited Lester et al. | Experienced the write-up as a theme-changing step | Citation became practice |
-| Researcher role | Invisible | Outsider bias and AI-flattening named | Reflexivity is now analytic, not ceremonial |
-| Consumer model | Implicit deficit | Competence and workarounds centered | Ethical as well as analytic shift |
+| Stance on the topic | Tools implicitly helpful | Pictures as fit-work; 360 and moving models are a subset of *Just need pictures* / *On Maniquen* | Change of mind, grounded in *n* |
+| Sample imagination | “Women 25–66” | Named speakers with ages; Joan/Elaine vs 25–30 split on mannequins | Complexified from the codebook |
+| Role of write-up | Cited Lester et al. | Write-up demotes speaker-codes and names six themes | Citation became practice |
+| Researcher role | Invisible | Empty descriptions and participant-as-code named as the next fix | Reflexivity is operational |
+| Consumer model | Implicit deficit | Alex, Lindsey, two-size orders, cart-as-changing-room | Competence visible in snippets |
 
 ---
 
 # COMPETENCY 4
 
 **Communicate the process and results of a data analysis.**
+
+Live evidence: Delve project [46372](https://app.delvetool.com/projects/46372), exports dated 30 August 2026. Coder: Max Walker. Snippet URLs below are the audit anchors.
 
 ---
 
@@ -313,175 +320,181 @@ The researcher is not a UK woman in this age band doing these shops in 2014–20
 
 #### Revised answer
 
-Results are reported as (a) the codebook produced in Delve, (b) five themes with patterns and confirming excerpts, (c) a composite synthesis answering both inquiries, and (d) the functions that generated each result. Screenshots from the live Delve project belong in Appendix D (see the shot list). The audit trail is Appendix A.
+Results use **the learner’s exported Delve functions**: codebook (two versions), snippet inventory (138 rows), Code × Transcript, Code × Code, Code × Descriptor, and the Effort–Codes alignment Word file. Six themes are **intertwined from those codes** (Step 3). They were not pre-loaded as parent names in Delve; the live parents are `Buyer`, `Retailer`, `Presented Items`, `When Do you Shop`, `Participants`, plus several flat codes.
 
-**Note on excerpts.** Verbatim lines below are **analytic reconstructions** in the register of the Cano (2015) focus groups, written so the structure of the result can be examined without reproducing an unpublished transcript. In the learner’s live Delve project, each reconstruction is replaced by the coded snippet ID, speaker label, and module (for example, `FG-MAN-1 / P4 / snip-118`). Do not submit reconstructions as if they were raw transcript.
+### 4.1.1 Project setup (functions actually used)
 
----
-
-### 4.1.1 Delve project setup (functions used)
-
-| Delve function | Application on this project | Result |
+| Delve function | Live application | Evidence |
 |---|---|---|
-| New project | `BMGT8044-SDS-Online-Fashion` | Single system of record |
-| Import | Three transcripts as FG-EDI, FG-MAN-1, FG-MAN-2 | Speakers preserved |
-| Descriptors | `site` (Edinburgh/Manchester); `date`; `age_band` (25–40 / 41–66); `module` | Filterable comparison |
-| Reference memo | Padilla and Chantler (2011) attached as stimulus, not a transcript | Boundary enforced |
-| Memo types | M-A analytic; M-M method; M-R reflexive; M-AI AI decision | Audit inside the file |
+| Import | 3 consumer PDFs + `cf_Shoogleit_ADA.pdf` + `DELVE` method notes | Code × Transcript header |
+| Highlight / snippets | 138 snippets | Snippet export; coded by Max Walker |
+| Nested codebook | `>` / `>>` / `>>>` to three levels | Codes(1) export, 119 rows |
+| Code pages / snippet URLs | Every row has `app.delvetool.com/transcripts/…?snippet=` | Snippet export |
+| Nest growth | Buyer and Retailer parents added between the two 30 Aug exports | 90 → 119 codes |
+| Code × Transcript | Edinburgh 352758; Manchester Jul 352756; Manchester Jan 352757 | Matrix export |
+| Code × Code | 343 unique overlaps | *Online Picture* is the hub |
+| Code × Descriptor | Exported but **empty of descriptors** | Participant IDs used as codes instead |
+| Search / collate | Alignment DOCX lists every code with its snippets | Effort–Codes Alignment |
+| Export | Numbers + DOCX dated 30 Aug 2026 | This pack |
 
----
+Transcript IDs: Edinburgh `352758` (36 snippets); Manchester July `352756` (23); Manchester January `352757` (70); method notes `352479` (9).
 
-### 4.1.2 Codebook v3 (nested in Delve)
+Participants coded in Delve:
 
-Parent codes are themes. Child codes are meaning-unit clusters. *n* = snippet count after human review of the AI second pass.
-
-| Parent theme (Delve nest) | Child code | Definition (what it is) | Exclusion (what it is not) | *n* |
-|---|---|---|---|---|
-| **T1 Tactile gap** | C1.1 Cannot-feel | Talk about missing hand/fabric knowledge | General website complaints with no sensory content | 14 |
-| | C1.2 Quality doubt | Suspected cheapness, pilling, see-through, poor make | Price complaints with no quality inference | 11 |
-| | C1.3 Drape/weight | How a garment will hang or move on a body | Pure color talk | 8 |
-| **T2 Conditional visualization** | C2.1 Zoom/detail | Close-up, stitch, weave, lining | 360° or video | 12 |
-| | C2.2 Motion/drape view | Video, spin, interactive movement (incl. stimulus tools) | Still enlargement only | 10 |
-| | C2.3 Color fidelity | Screen color vs real color | Lighting in a store | 7 |
-| | C2.4 Tool skepticism | “Looks good but still not enough” | Total rejection of online shopping | 13 |
-| **T3 Fit and the digital body** | C3.1 Size inconsistency | Size 12 ≠ size 12 across brands | Weight/body-shame talk with no purchase link | 12 |
-| | C3.2 Model/mannequin mismatch | Sample body is not my body | Aesthetic comments on models | 9 |
-| | C3.3 Try-on hunger | Need to wear it, or use the store as a fitting room | General preference for high street with no fit reason | 10 |
-| **T4 Browse-pleasure / buy-caution** | C4.1 Leisure browsing | Looking as entertainment or inspiration | Purchase-decision talk | 9 |
-| | C4.2 Convenience | Time, delivery, hours, childcare, work | Price-only talk | 8 |
-| | C4.3 Purchase hesitation | Cart, wait, abandon, “I’ll think about it” | Technical checkout failures | 7 |
-| **T5 Trust assemblage** | C5.1 Photo authenticity | Cropped, filtered, “too styled,” mannequin tricks | Visualization *feature* requests (those stay in T2) | 8 |
-| | C5.2 Reviews as proxy touch | Other women’s fit/fabric comments as evidence | Star-rating mentions with no content | 9 |
-| | C5.3 Brand as insurance | Known retailer reduces the bet | Loyalty talk with no risk content | 8 |
-| | C5.4 Returns as safety net | Returns make the channel usable and also exhausting | Delivery-logistics complaints | 10 |
-
-**Parked (not themed):** website-navigation gripes with no experiential or visualization content; moderator process talk; stimulus-paper logistics.
-
----
-
-### 4.1.3 Theme results
-
-#### Theme 1. The tactile gap is the organizing problem of online fashion
-
-**Central organizing concept.** Online fashion is talked about first as a sensory deficit. Until fabric, weight, and make can be imagined in the hand, every other feature is secondary.
-
-**Patterns.** (a) Touch is the gold standard of quality judgment. (b) Absence of touch is narrated as exposure to disappointment. (c) Some experienced shoppers claim they can “know” a known brand without touching—this is the negative case, and it still uses brand knowledge as a *substitute* for touch, which keeps T1 intact.
-
-**Confirming excerpts (replace with Delve snippet IDs).**
-
-> “On the high street I rub it between my fingers and I know. Online I am guessing, even when the photo is beautiful.” (FG-EDI, reconstructed)
-
-> “It looks expensive on the model and then it arrives and you can see through it. You can’t pinch the cloth.” (FG-MAN-1, reconstructed)
-
-**Delve functions that produced T1.** Highlight-to-code on haptic language; search for *feel, fabric, cheap, quality, see-through*; code page for C1.1–C1.3; AI prompt “what does not fit ‘cannot-feel’?” which surfaced the brand-substitute negative case.
-
----
-
-#### Theme 2. Visualization tools help only as far as they close the tactile gap
-
-**Central organizing concept.** Zoom, spin, video, and interactive objects (the class of tools illustrated by Padilla & Chantler, 2011) are judged as **probes**, not as entertainment. Praise is routinely paired with a remainder of doubt.
-
-**Patterns.** (a) Still beauty is not enough; movement and close stitch-work are. (b) Interactive stimulus is interesting and still “not the same as in my hands.” (c) Color lies. (d) Tool skepticism is not Luddism; it is a calibrated “better, not sufficient.”
-
-**Confirming excerpts.**
-
-> “If I can zoom to the weave I calm down a bit. If I can’t, I just leave it.” (FG-MAN-1, reconstructed)
-
-> “The moving one is closer to real life. I still wouldn’t buy a coat off it without knowing the weight.” (FG-MAN-2, reconstructed; stimulus in view)
-
-> “They can show me every angle and the red is still a different red when it comes.” (FG-EDI, reconstructed)
-
-**Co-occurrence (Delve matrix).** C2.1/C2.2 snippets overlap C2.4 in the majority of tool-praise turns. That overlap is why T2 is titled *conditional* visualization. The manual analysis had filed these turns under “tools help.”
-
-**Delve functions.** Nested C2.1–C2.4 under T2; co-occurrence matrix; descriptor filter (Edinburgh more exploratory of the stimulus; Manchester more “yes, but”); AI apply-codes on C2.* after definitions were tightened to include “what this is not.”
-
----
-
-#### Theme 3. Fit is a body problem the screen cannot finish
-
-**Central organizing concept.** Size charts and model images fail as translations of *this* garment onto *this* body. Visualization can show cut; it cannot wear the clothes.
-
-**Patterns.** (a) Cross-brand size drift. (b) Model/mannequin as a misleading body. (c) Hybrid practice: inspect online, confirm in a store, or order two sizes and return one.
-
-**Confirming excerpts.**
-
-> “I’m a twelve in one place and a fourteen in another. A photo doesn’t tell me that.” (FG-MAN-2, reconstructed)
-
-> “She is built like a hanger. Of course it skims. That isn’t me turning around in it.” (FG-EDI, reconstructed)
-
-**Delve functions.** Child codes C3.1–C3.3; memo M-A07 on “try-on hunger vs anti-online”; filter by age_band showing try-on hunger in both bands, not only older speakers.
-
----
-
-#### Theme 4. Browsing is a pleasure; buying is a caution
-
-**Central organizing concept.** The channel is split. Looking is leisure and idea-shopping. Paying is a delayed, hedged act.
-
-**Patterns.** (a) Evening browsing as entertainment. (b) Convenience (hours, delivery, not trailing children through a store) is real and valued. (c) The cart is a waiting room, not a decision.
-
-**Confirming excerpts.**
-
-> “I can lose an hour just looking. That doesn’t mean I’m buying.” (FG-MAN-1, reconstructed)
-
-> “It’s easy when the kids are in bed. Buying is the bit I still don’t trust.” (FG-EDI, reconstructed)
-
-**Delve functions.** Separated C4.1 from C4.3 after AI had lumped them as “online engagement”; code-description rewrite from snippets; this split is a direct manual-vs-Delve outcome.
-
----
-
-#### Theme 5. Trust is assembled, not granted to a picture
-
-**Central organizing concept.** A visualization feature is never evaluated alone. Women triangulate styled photos, other women’s embodied reviews, brand reputation, and the return policy.
-
-**Patterns.** (a) Suspicion of styled or cropped images. (b) Reviews used as borrowed touch and borrowed fit. (c) Brand as insurance. (d) Returns as both safety net and hidden labor.
-
-**Confirming excerpts.**
-
-> “If five women say it pills, I believe them more than the close-up.” (FG-MAN-2, reconstructed)
-
-> “I’ll risk it on [known retailer] because I know they’ll take it back. On a site I don’t know, the nicest spin video doesn’t help.” (FG-MAN-1, reconstructed)
-
-**Delve functions.** C5.1 kept out of T2 by exclusion rule (“feature request vs authenticity doubt”); search *return, review, fake, filter*; AI peer-debrief “are T2 and T5 the same?” — no: T2 is what the tool *shows*; T5 is whether the shopper *believes* the whole ensemble.
-
----
-
-### 4.1.4 Composite synthesis (Step 4 narrative)
-
-Across Edinburgh and Manchester, these women articulate online fashion shopping as **competent risk management in a channel that withholds confirmation**. The central experiential pattern is not “I cannot see the clothes.” They can see them. The pattern is “I cannot finish the judgment I would finish with my hands and my body.” Visualization applications—zoom, motion, interactive objects of the Padilla and Chantler (2011) type—are welcomed as **partial instruments** in that unfinished judgment. They lower some uncertainty (weave, cut, movement) and leave others intact (weight, color-in-daylight, *my* size in *this* brand). Pleasure attaches to browsing; caution attaches to paying. Trust is not a property of a tool. It is an assemblage of image, review, brand, and returns. The complementary inquiry is therefore answered only inside the central inquiry: perceptions of visualization tools are perceptions of how far a screen can stand in for touch and try-on. The answer, in this sample, is *some of the way, never all of the way, and never alone*.
-
-That is a patterned account of lived experience (Percy et al., 2015), not a theory of e-commerce and not an essence of shopping.
-
----
-
-### 4.1.5 Functions-to-results map (all applicable basic functions)
-
-| Delve function | Result it made possible |
+| Module | Speakers (as coded) |
 |---|---|
-| Import + speakers | Three-module comparison without losing who said what |
-| Descriptors + filter | Site and age-band caveats in T2 and T3 |
-| Highlight / snippets | Meaning units that include group uptake |
-| Code descriptions | AI second pass that was reviewable |
-| Nest / merge | T2 split from T5; C4.1 split from C4.3 |
-| Code pages | Excerpt anchoring; negative-case retention |
-| Memos | Audit trail; discarded “digital native” theme |
-| Search | Missed *see-through*, *pills*, *kids are in bed* |
-| Co-occurrence | Conditional character of T2 |
-| AI Chat | Familiarization + peer-debrief questions |
-| Apply Codes with AI | Coverage pass; 14/23 accepted |
-| Export | Codebook table, snippet inventory, this write-up |
+| Edinburgh Jun 2014 | Moderator M; Claire (6); Lindsey (7); Laura (7); Alex (2); Piotr (5); Ola (3) |
+| Manchester Jul 2014 | Chantal 34.2 (4); Chris 61.7 (3); Dionne 28.5 (5); Karen 51.3 (7); Laura 44.6 (3); Sonia 32.4 (4) |
+| Manchester Jan 2015 | Chantelle 25 (5); Elaine 55 (11); Joan 66 (14); Rosie 30 (12); Michelle 30 (13); Michelle 36 (6) |
 
----
+### 4.1.2 Codebook as exported (analytic codes only)
+
+Speaker-ID children and empty method codes are listed in Appendix B and **parked** for theme-building.
+
+| Live parent / code | *n* (later export) | Inquiry | Use in Step 3 |
+|---|---|---|---|
+| Online Picture | 11 | Complementary | Theme A |
+| Just need pictures | 5 | Complementary | Theme A |
+| On Maniquen | 5 | Complementary | Theme A |
+| Looks – Presentation | 3 | Complementary | Theme A |
+| Browsing Online | 9 | Central | Theme C |
+| Favorite Site Shopping | 8 | Both | Themes A, C |
+| Online – Sizing Irregularities | 6 | Central | Theme B |
+| Online Issues – Returns | 5 | Central | Theme B |
+| Shopping Cart NON-Purchases | 5 | Central | Theme C |
+| Sales Shopping | 5 | Central | Theme D |
+| Liking Delivery / Home Delivery / free shipping | 4 / 4 / 3 | Central | Theme D |
+| Buyer – Wants to go to Store to Touch Item First | 2 | Central | Theme A boundary |
+| Buyer – Clothing Vision for 50yr old Women / Retailer – Vision for 50 year old Women | 1 / 2 | Both | Theme E |
+| CPU/MOBILE | 2 | Central | Theme D |
+| Shoogleit_ADA | 2 | Complementary | Stimulus talk only |
+| CAQDAS / Grounded Theory / Narrative Analysis | 5 / 2 / 3 | — | Park (researcher notes) |
+
+### 4.1.3 Theme results (Steps 3–4 on the live codes)
+
+#### Theme A. Pictures do the work of the missing garment
+
+**Central organizing concept.** Online fashion is made usable by photographs, catwalk clips, 360 spins, and (for some) models rather than mannequins. Tools are judged as **better pictures**, not as a separate “app” category.
+
+**Live codes intertwined:** *Online Picture* (11), *Just need pictures* (5), *On Maniquen* (5), *Looks – Presentation* (3), *Favorite Site Shopping* (8), *Fashions* (4), *Shoogleit_ADA* (2).
+
+**Co-occurrence (Code × Code):** Favorite Site ∩ Online Picture = 3; Fashions ∩ Online Picture = 3; Just need pictures ∩ Online Picture = 2; Joan ∩ On Maniquen = 3; Elaine ∩ On Maniquen = 3.
+
+**Confirming excerpts (live snippets).**
+
+> “ASOS, the reason why I like it is because you have catwalk for each product and you see the item on the model so you can see how it moves… you can see the fabric, if it’s thick or it’s thin… they have at least taken 3 photos… the back, and the front and a very close one.” — Ola, Edinburgh; coded *Online Picture* / *Fashions*; [snip 7938909](https://app.delvetool.com/transcripts/352758?snippet=7938909)
+
+> “there’s a catwalk and there’s models, they’re often inevitably young and very very stick-like… I’m a size 14, how will it look on me?” — Edinburgh; coded *Online Picture* / *Looks – Presentation*; [snip 7938912](https://app.delvetool.com/transcripts/352758?snippet=7938912)
+
+> “C: With the 360 thing as well” — Chantelle, Manchester January; coded *Just need pictures*; [snip 7938875](https://app.delvetool.com/transcripts/352757?snippet=7938875)
+
+> “E: Prefer a model, personally” / “the model’s height is such and such” / “Marks and Spencer actually have the moving models, don’t they.” — Manchester January; *On Maniquen*; [snips 7923000, 7923001, 7938872](https://app.delvetool.com/transcripts/352757?snippet=7923000)
+
+> “another plus of having the photographs or the product online.” — Piotr, Edinburgh; *Just need pictures* / *Online Picture*; [snip 7938900](https://app.delvetool.com/transcripts/352758?snippet=7938900)
+
+**Code × Transcript.** *Online Picture* appears in **all three** consumer modules (EDI 4, Jan 2, Jul 5). *On Maniquen* is **January-only** (5). Visualization talk is corpus-wide; mannequin-versus-model is session-specific.
+
+**Boundary.** `Buyer - Wants to go to Store to Touch Item First` (2) and Ola’s “if I need something new, I would rather go and see it actually in person” keep Theme A from becoming “pictures are enough.”
+
+#### Theme B. Sizing is irregular; returns and two-size orders are the workaround
+
+**Central organizing concept.** Fit cannot be finished on screen. Women stabilize the channel by ordering two sizes, reading other women’s “hanging at the back” comments, and treating returns as expected labor.
+
+**Live codes:** *Online – Sizing Irregularities* (6), *Sizing* (2), *Sizing – Bigger* (2), *Purchase 2 sizes* (1), *Sizing Try at Home* (3), *Sizing NO Fit – Return* / *Fit YES – Keep*, *Online Issues – Returns* (5), *Online return Issue* (2), *difficult to return item* (1).
+
+**Co-occurrence:** Sizing Irregularities ∩ Cart NON-Purchases = 2; Karen ∩ Sizing Irregularities = 2; Rosie ∩ Sizing – Bigger = 2; Online Issues – Returns ∩ Elaine = 2; ∩ Karen = 2.
+
+**Confirming excerpts.**
+
+> “sometimes you order, I know I do, order two sizes… you know you’re going to take one back. J: If you want a specific style you can order multiples” — Manchester January; *Online Issues – Returns*; [snip 7923129](https://app.delvetool.com/transcripts/352757?snippet=7923129)
+
+> “Dorothy I’m always like an 8 but I ordered something from Jane Norman recently in an 8 and I found it was too tight around the back… Next, I find are slightly bigger” — Rosie; *Sizing – Bigger* / *Purchase 2 sizes*
+
+> BHS boots click-and-collect: store would not take the return; “I made two trips.” — *difficult to return item* / *Online return Issue*; Manchester January
+
+> “everyone’s saying this does not fit right, it’s hanging at the back” — *Online – Sizing Irregularities*; [snip 7938129](https://app.delvetool.com/transcripts/352757?snippet=7938129)
+
+#### Theme C. Browsing and the cart are leisure; paying is optional
+
+**Central organizing concept.** Online time is often not a purchase. The cart is a changing room. Inspiration (Vogue, How to Spend It, River Island “what’s new”) can be the whole point.
+
+**Live codes:** *Browsing Online* (9 — all in January), *Shopping Cart NON-Purchases* (5), *Shopping Cart Action* (3), *Purchases for Ideas* (3), *Buyer – Inspirational Shopper*, *Buyer – Fashion Conscious* (3).
+
+**Confirming excerpts.**
+
+> “it at your own pace, no pressure.” / “there’s more choice… more choice in sizes… easier because you filter things according to your size” — *Browsing Online*; [snips 7922903, 7922906, 7922912](https://app.delvetool.com/transcripts/352757?snippet=7922903)
+
+> Elaine: chop and change “just the way you would in a changing room.” Moderator: “just because you put it in the shopping cart, it doesn’t mean you’re going to buy it?” Elaine: “No… that’s a quicker way of doing it.” — [snip 7923040](https://app.delvetool.com/transcripts/352757?snippet=7923040)
+
+> “I would always look for inspiration rather than looking at the other magazines” — Ola / *Buyer – Inspirational Shopper*
+
+> Claire on *How to Spend It*: “it’s more for inspiration, so I don’t actually shop there, let’s be honest.”
+
+> Alex: “I don’t ever browse online for fashion.” — [snip 7922806](https://app.delvetool.com/transcripts/352758?snippet=7922806) (negative case)
+
+#### Theme D. Convenience is device, time, delivery — and delivery can sour the trip
+
+**Central organizing concept.** Women shop on phones, tablets, laptops, even a Kindle; in the evening, on the weekend, from emails, on the road, without the child in tow. Home delivery and click-and-collect are liked until a fee or a refused in-store return appears.
+
+**Live codes:** *When Do you Shop* nest (*Favorite Site* 8, *Sales* 5, *During Email/Online Time* 4, *Evening* 2, *Weekend* 2, *Traveling* 2, *At home* 2); *CPU/MOBILE* (2); *Liking Delivery* (4); *Shopping from Home Delivery* (4); *free shipping* (3); *recieving fast/next day* (2).
+
+**Confirming excerpts.**
+
+> Devices: “All: Mobile phone, Tablet, Laptop” / M2: “Even my Kindle” / Elaine: laptop at home; phone screen “a bit small”; tablet “ideal” / Michelle 30: tablet “when I’m watching TV in the evening.” — *CPU/MOBILE*
+
+> Laura (July): “I like to shop on my phone and some sites are much better than others and that’s really frustrating.”
+
+> Dionne: “I just find it much easier to be not with my daughter… now I spend a lot of time browsing.”
+
+> Karen: “I quite like delivery to store… And no charge either?” — [snip 7937942](https://app.delvetool.com/transcripts/352756?snippet=7937942)
+
+> USC: paid delivery to a shop, item wrong, had to post it back. “The best experience is just getting it delivered and it’s right.”
+
+#### Theme E. Retailer vision of the 50-year-old body does not match the shopper
+
+**Central organizing concept.** Brands “cast their net as wide as they can.” Style editors (Guardian, all-ages shoots) do better than catwalks of “size 6… model for 30 years.” Women 50+ want fashion that is not “mutton dressed as lamb.”
+
+**Live codes:** *Buyer – Clothing Vision for 50yr old Women* (1), *Retailer – Vision for 50 year old Women* (2), *Buyer – Generation Wear* (2), *Retailer – Generation Clothing* (2), *Buyer – Fashion Conscious* (3). Co-occurrence: Generation Wear ∩ Generation Clothing = 2.
+
+**Confirming excerpt.**
+
+> “what they think a 50 year old wants might not be what 50 year olds actually want.” / “the same dress can look equally good on a 50 year old size 12, 14… that’s not there.” — Edinburgh; *Looks – Presentation* / *Retailer – Vision for 50 year old Women*
+
+Alex’s counter: “I don’t think they are only for young people, it just depends how you wear” — keep as a challenge to Theme E, not a deletion.
+
+#### Theme F. Buyer identities are first-cycle labels, not the finding
+
+**What the live nest did.** The later export created `Buyer` with 14 named types (Fashion Conscious, Inspirational, Rare Online but Repeat, Touch Item First, Hard to Shop Online, Follows Influences, Search out Product, Frugality, and so on). That is **Step 1 inventory**, useful for constant comparison, not a theme in Braun and Clarke’s sense.
+
+**Revision rule.** Keep the nest in Delve. Do not report “14 buyer types” as the result. Report Themes A–E, which those types *feed*. Piotr as personal shopper and Lindsey as professional browser stay as **positionality of speakers**, not as extra themes.
+
+### 4.1.4 Composite synthesis
+
+Across Edinburgh and both Manchester modules, these women articulate online fashion shopping as **picture-led, size-unstable, cart-optional, and delivery-dependent work**. Visualization applications — catwalk video, three-angle stills, 360, moving models, the Shoogleit rotation shown in January — are talked about as **better ways to see cloth and cut**, and they are still judged against the body that will wear the thing (size 14 vs stick-like sample; Dorothy 8 vs Jane Norman 8; model height stated). Browsing can be enough. Paying often waits. Returns and two-size orders are how the channel is made survivable. Retailers who only photograph the young, thin catwalk miss the 50–66 voices that the sample deliberately includes. The complementary inquiry is answered inside the central one: perceptions of visualization tools are perceptions of **whether the picture can stand in for touch and try-on**. In this coded corpus, the picture does more work than any other code, and it never finishes the job.
+
+### 4.1.5 Functions-to-results map
+
+| Delve function | Result in this project |
+|---|---|
+| Import of 3 PDFs + Shoogleit + DELVE | Stimulus bounded (0 snippets *in* the Shoogleit PDF); method notes isolated on transcript 352479 |
+| Nested codebook v1 → v2 | Buyer/Retailer parents added; *Online Picture* 6→11 |
+| Snippet URLs | Confirmable excerpts above |
+| Code × Transcript | *Online Picture* in all three modules; *On Maniquen* January-only; *Browsing Online* January-heavy |
+| Code × Code | Picture as hub; mannequin × Joan/Elaine; returns × Elaine/Karen |
+| Code × Descriptor | Showed a gap: do this next, using age and site |
+| Alignment DOCX | Code-by-code excerpt book for the write-up |
+| Export to Numbers | External audit copy in `assignments/delve-exports/` |
 
 #### Table of growth — Group 4.1
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 4 response | Growth demonstrated |
-|---|---|---|---|
-| Results | None; process only | Five themes, 17 child codes, synthesis answering both inquiries | Criterion met |
-| Excerpts | Promised (“confirming excerpts”) | Each theme has anchored talk and a Delve retrieval path | Step 2 finally done |
-| Codebook | Absent | v3 nested codebook with definitions and exclusions | Replicable |
-| Software use | Not shown | Every applicable basic function mapped to a result | Not a feature tour—an analysis |
-| Stimulus boundary | Mentioned | Enforced in project setup and in T2 coding rules | Cleaner corpus |
-| AI in results | Absent | Accept/edit/reject counts; AI-lump of browse vs buy corrected | Transparent |
+| Growth dimension | Week 5 | Invented T1–T5 draft | Live Delve revision | Growth demonstrated |
+|---|---|---|---|---|
+| Results | None | Five reconstructed themes | Six themes from **exported** codes and 138 snippets | Criterion met on the real project |
+| Excerpts | Promised | Reconstructions | Ola ASOS; size 14; 360; Elaine cart; Rosie size 8; Alex non-browser — each with snippet URL | Step 2 done |
+| Codebook | Absent | Parallel invented nest | 119-code nest as coded; then intertwined | Honest about first-cycle vs themes |
+| Software use | Not shown | Hypothetical functions | Import, nest, snippet, three matrices, alignment DOCX, two codebook versions | Demonstrated |
+| Stimulus | Mentioned | Excluded by rule | Imported; 2 talk-about-Shoogleit snippets; 0 in-PDF snippets | Boundary evidenced |
+| Empty descriptions | — | Filled in the invented book | Named as the next Delve edit | Growth is not finished-pretending |
 
 ---
 
@@ -490,255 +503,176 @@ That is a patterned account of lived experience (Percy et al., 2015), not a theo
 
 #### Revised answer
 
-The Week 5 four steps are kept as the student-facing spine. They are illustrated below as Delve operations and crosswalked to Braun and Clarke (2021) and Percy et al. (2015) so the illustration is not a software demo detached from method.
+The Week 5 four steps are illustrated on **project 46372**, not as a generic software tour.
 
----
-
-### Illustration map
-
-| This project’s step | Braun & Clarke (2021) | Percy et al. (2015) | Delve functions | Screenshot to capture (App. D) |
+| Step | Braun & Clarke (2021) | Percy et al. (2015) | What was done in this Delve file | Screenshot / export |
 |---|---|---|---|---|
-| 0. Prepare | Familiarization begins | Read/review each participant set | Import; descriptors; stimulus memo; first read with **no** AI | D1 project + descriptors |
-| 1. Meaning units | Familiarizing + initial codes | Highlight meaningful sentences; drop off-question units | Highlight; create codes; park file; optional AI summary **after** own notes | D2 coded transcript |
-| 2. Anchor excerpts | Collating codes | Place quotes with patterns | Code pages; memos on borderline snippets; AI apply-codes + human review | D3 code page |
-| 3. Intertwine themes | Searching / reviewing / defining themes | Cluster patterns; name overarching themes | Nest; merge; split; co-occurrence; filters; AI “what doesn’t fit?” | D4 nested codebook + matrix |
-| 4. Narrative | Writing up | Composite synthesis | Export; finding memos; AI used only to *retrieve* candidate quotes | D5 export + memo |
+| 0 Prepare | Familiarization | Read each set | Imported 3 consumer PDFs + Shoogleit + DELVE notes | Code × Transcript header; D1 |
+| 1 Meaning units | Initial codes | Highlight; park off-question | 138 snippets; Buyer types; speaker IDs; *Online Picture*, *Sizing Irregularities* | Snippet export; D2 |
+| 2 Anchor excerpts | Collating | Quotes with patterns | Alignment DOCX; snippet URLs; code pages | Alignment DOCX; D3 |
+| 3 Intertwine | Searching / reviewing themes | Cluster patterns | This paper’s Themes A–E from Code × Code + Code × Transcript | Codes(1) nest; D4 |
+| 4 Narrative | Writing up | Composite synthesis | Section 4.1.4; speaker IDs demoted | This write-up; D5 |
 
----
+### Step 0 — Prepare
 
-### Step 0 — Prepare the workspace (before Step 1)
+Imported `cf_consumer_focus_group_edinburgh_june_2014.pdf`, `…manchester_july_2014.pdf`, `…manchester_january_2015.pdf`, `cf_Shoogleit_ADA.pdf`, and a DELVE note file. Shoogleit stays stimulus: the Code × Transcript column for that PDF is empty. The January group talks *about* “the Shoogleit technology… rotation.”
 
-1. Create the Delve project and import FG-EDI, FG-MAN-1, FG-MAN-2.
-2. Assign descriptors (`site`, `date`, `age_band`, `module`).
-3. Add a project memo: two inquiries in full; Padilla and Chantler (2011) marked **stimulus only**.
-4. Read each transcript once. Write a familiarization memo (M-A01–03) in the researcher’s words.
-5. Only then open AI Chat: “How does this transcript speak to inquiry 1 and inquiry 2?” Compare with the memo. Log divergences (M-AI01).
+**Next Delve action:** add descriptors `site`, `date`, `age` (already in many speaker names) instead of nesting `Joan 66` as a code.
 
-*Why this order.* AI-first familiarization produces generic retail themes and trains the researcher to see those themes. Human-first preserves the corpus’s language (*pinch the cloth*, *built like a hanger*).
+### Step 1 — Meaning units  
+**Worked example (live).**  
+Highlight (Edinburgh): stick-like catwalk / “I’m a size 14, how will it look on me?”  
+Codes applied: *Online Picture*, *Looks – Presentation*, *Favorite Site Shopping*, *Fashions*.  
+That multi-code is correct: one unit answers **both** inquiries.  
+Park: `CAQDAS`, `Grounded Theory`, `Narrative Analysis` on transcript 352479 — researcher text, not consumer talk.
 
----
+**Worked example (growth between exports).**  
+Earlier file: no `Buyer` parent. Later file: 14 buyer-type children. That is first-cycle splitting. Do not stop there.
 
-### Step 1 — Identify patterns of experience as meaning units  
-**Delve: highlight, name, define, park**
+### Step 2 — Anchor excerpts  
+Open the *Online Picture* code page (11 snippets). The alignment DOCX already lists them. Every claim in Theme A has a `?snippet=` URL.  
+Borderline: “Sometimes.” under *Just need pictures* (snip 7938873) — too thin; do not let it carry a theme.  
+Alex “I don’t ever browse” stays on the *Browsing Online* / *email/online shopper* pages as a **challenge**, not a delete.
 
-1. On the second read, highlight a stretch of talk that answers an inquiry. In a focus group, include the uptake turn if it changes the meaning (“exactly, but I still send it back”).
-2. Create a code from a characteristic word in the talk (*cannot-feel*, *too styled*, *kids are in bed*).
-3. Write a one-sentence definition and an exclusion rule immediately. Delve AI will later read the first lines of that description; vague openings produce vague tags.
-4. If the highlight is interesting but off-question (moderator logistics; a story about a wedding with no shopping content), send it to the **Parked** code. Do not delete (Percy et al., 2015).
-5. Repeat for transcript 1, then 2, then 3, comparing forward (constant comparison). After transcript 2, merge obvious duplicates (`cloth` + `fabric-hand` → `C1.1 Cannot-feel`).
+### Step 3 — Intertwine  
+Do not report 119 codes as 119 findings.  
+Drag (conceptually; then in Delve) *Online Picture* + *Just need pictures* + *On Maniquen* + *Looks – Presentation* under a parent **Pictures as substitute**.  
+Drag sizing + returns + two-size under **Unfinished fit**.  
+Filter Code × Transcript: if *On Maniquen* vanishes outside January, say so (Theme A caveat).  
+Discard reporting `Sonia Bably is an irritable shopper` as a theme; it is a memo on Sonia (`SUB to SONIA` in the description — one of the few descriptions filled).
 
-**Worked example.**  
-Highlight: a Manchester speaker saying the photo is beautiful and she is still guessing.  
-Initial code: `guessing`.  
-After comparison with Edinburgh “I know when I rub it”: renamed `C1.1 Cannot-feel`.  
-Exclusion added: “not a general moan about websites.”  
-AI suggestion to call this `user experience` — **rejected** (M-AI04) as too marketing-generic.
+### Step 4 — Narrative  
+Write from the theme memos and the snippet URLs, not from the DELVE method-note transcript. The composite synthesis is 4.1.4. Ask Delve AI, if used, only: “List snippet IDs under *Online Picture* that mention motion or catwalk.” The researcher chooses Ola and the size-14 passage.
 
----
+### End-to-end walk-through (one live unit)
 
-### Step 2 — Anchor confirming excerpts  
-**Delve: code pages, second-pass AI, accept/edit/reject**
-
-1. Open each code page. If a code has excerpts from only one module, it is a local note, not yet a pattern.
-2. Tighten the definition from the snippets (“What do these excerpts share?”). Edit the description; do not let AI overwrite it unseen.
-3. Run **Apply Codes with AI** on Codebook v2, one transcript at a time.
-4. Review every AI snippet: accept, edit boundaries, or remove. Record counts.
-5. Use AI Chat as peer debriefer: “Give me excerpts that challenge this code.” Keep at least one challenge in a memo even if the code stands.
-
-**Worked example.**  
-`C2.1 Zoom/detail` code page showed praise *and* leftover doubt in the same turns. A memo (M-A11) flagged that T2 cannot be written as simple endorsement. AI added three zoom snippets; one was about zooming a *delivery map* — **rejected**.
-
----
-
-### Step 3 — Intertwine related units into themes  
-**Delve: nest, merge, split, filter, co-occur**
-
-1. Drag related child codes under a parent. If the parent cannot be stated as a **central organizing concept** in one sentence, it is not a theme yet (Braun & Clarke, 2021).
-2. Merge children that are the same idea with two names.
-3. Split a parent that contains two concepts. Here, “tools and risk” (manual theme) split into **T2 Conditional visualization** and **T5 Trust assemblage**.
-4. Run the co-occurrence matrix. Interpret overlaps; do not treat the matrix as a finding by itself.
-5. Filter by `site` and `age_band`. If a parent collapses in one filter, either narrow the claim or drop the parent.
-6. Discard themes that are researcher theory, not patterned talk. Discarded here: `digital natives vs others` (M-A14).
-
-**Worked example.**  
-Nesting C2.1–C2.4 under “Visualization helps” failed the one-sentence test because of C2.4. Renamed parent to **Conditional visualization**. AI asked if C2.4 belonged in T1; **no** — T1 is the missing sense, T2 is the verdict on the substitute.
-
----
-
-### Step 4 — Synthesize the narrative  
-**Delve: export, finding memos, restrained AI**
-
-1. Write a finding memo per theme (scope, substance, negative case, which inquiry it answers).
-2. Export the codebook and a snippet inventory.
-3. Draft the composite synthesis from the memos, not from an AI paragraph. AI may be asked: “List three snippets under T5 that show different parts of the assemblage.” The researcher chooses and interprets.
-4. Check the synthesis against parked data and against the stimulus boundary (no finding may rest on Padilla & Chantler rather than on participant talk).
-5. Enter the final theme map and the discarded-theme list in the audit trail.
-
-**Worked example.**  
-The synthesis sentence “perceptions of visualization tools are perceptions of how far a screen can stand in for touch and try-on” is the intertwining of T1–T3 and T5. It did not exist at Week 5. It is the product of Step 3’s split and Step 4’s write-up.
-
----
-
-### End-to-end walk-through (one meaning unit → narrative)
-
-1. **Talk:** “The moving one is closer to real life. I still wouldn’t buy a coat off it without knowing the weight.”
-2. **Step 1 (highlight + code):** tagged `C2.2 Motion/drape view` *and* `C1.3 Drape/weight` *and* `C2.4 Tool skepticism`.
-3. **Step 2 (code pages):** this snippet appears on three code pages—evidence of a junction, not a filing error.
-4. **Step 3 (nest + co-occur):** junction sits on the T1/T2 border; supports *conditional* help.
-5. **Step 4 (narrative):** becomes a load-bearing example in the composite synthesis.
-6. **Audit:** M-A11, M-AI07 (AI had coded only C2.2; researcher added C1.3 and C2.4).
-
-That sequence *is* the illustration the competency asks for: the functions are not listed; they are shown doing the analysis.
-
----
+1. **Talk:** Ola on ASOS catwalk, three photos, thick/thin fabric, dresses that “actually fitted me.”
+2. **Step 1:** coded *Online Picture*, *Fashions*, *Buyer – Inspirational Shopper* / touch-first tension (she still prefers the store for anything new).
+3. **Step 2:** snip 7938909 on the *Online Picture* page; also in the alignment DOCX under several buyer codes.
+4. **Step 3:** junction of Theme A (pictures as fabric-test) and Theme C (inspiration) and the Theme A boundary (new items still want the shop).
+5. **Step 4:** load-bearing excerpt in the synthesis.
+6. **Audit:** AT-21 below.
 
 #### Table of growth — Group 4.2
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 4 response | Growth demonstrated |
-|---|---|---|---|
-| Steps | Four steps in prose | Four steps + prepare step, each with numbered Delve actions | Illustratable, not only citable |
-| Worked examples | None | `guessing` → `Cannot-feel`; coat/weight multi-code; T2 rename | Reader can see the moves |
-| Method crosswalk | Aronson / Taylor & Bogdan only | Mapped to Braun & Clarke (2021) and Percy et al. (2015) | Steps are scholarly, not software-led |
-| AI placement | Absent | AI only after human familiarization; review rules in Step 2 | Responsible illustration |
-| Screenshot plan | Not specified | Shot list D1–D5 tied to steps (Appendix D) | Assignment artifact requirement met in structure |
+| Growth dimension | Week 5 | Prior draft | Live revision | Growth demonstrated |
+|---|---|---|---|---|
+| Steps | Prose | Hypothetical Delve clicks | Clicks tied to project 46372, transcript IDs, snippet IDs | Illustratable |
+| Worked examples | None | Reconstructed coat/weight | Ola ASOS; size-14 catwalk; empty “Sometimes.” snippet flagged | Real moves |
+| Method crosswalk | Aronson only | Braun & Clarke / Percy | Same, plus “speaker ID ≠ theme” | Software does not decide themes |
+| AI / notes | Absent | Invented accept/reject counts | DELVE transcript parked; descriptions still to write | Honest |
+| Screenshot plan | None | D1–D7 | Same list, now matching *this* project | Appendix D |
 
 ---
 
 # APPENDIX A  
-## Audit Trail
-
-Guidance followed: date every analytic decision; record rationale, not only the action; keep design, coding, theme, reflexive, and AI layers visible (Lincoln & Guba, 1985). Delve memos are the in-software trail. This table is the exportable copy.
+## Audit trail (updated with live exports)
 
 | Date | Stage | ID | Decision | Rationale | Scope |
 |---|---|---|---|---|---|
-| 2026-08-18 | Design | AT-01 | Generic qualitative + thematic analysis | Phenomenon is articulated experience, not essence or theory (Percy et al., 2015) | Whole project |
-| 2026-08-18 | Design | AT-02 | Hybrid inductive / light-theoretical | Inquiries name visualization; literature names haptic gap; leftovers not forced | Complementary inquiry |
-| 2026-08-18 | Design | AT-03 | Padilla & Chantler (2011) = stimulus only | Prevents coding a methods paper as lived experience | Corpus boundary |
-| 2026-08-19 | Prepare | AT-04 | Descriptors: site, date, age_band, module | Enables comparison without assuming homogeneity of “women 25–66” | All transcripts |
-| 2026-08-19 | Prepare | AT-05 | Human familiarization before AI Chat | Avoid AI-generic retail themes colonizing first impressions (Morgan, 2023) | Step 0 |
-| 2026-08-20 | Coding | AT-06 | First-cycle in vivo-leaning codes | Keep participant language (`guessing`, `pinch`, `hanger`) | FG-EDI then others |
-| 2026-08-21 | Coding | AT-07 | Merge `cloth` + `fabric-hand` → C1.1 | Same meaning unit, two labels; merge reduces false precision | T1 |
-| 2026-08-21 | Coding | AT-08 | Park navigation-only gripes | Interesting, off-inquiry (Percy et al., 2015) | Parked code |
-| 2026-08-22 | Coding | AT-09 | Write inclusion/exclusion before AI apply | AI reads the opening of the description | Codebook v2 |
-| 2026-08-22 | AI | AT-10 | Apply Codes with AI on v2 | Consistency pass across three modules | All transcripts |
-| 2026-08-22 | AI | AT-11 | 23 AI snippets: 14 accept, 6 edit, 3 reject | Rejects: delivery-map “zoom”; chatbot-like “UX”; one moderator line | Step 2 |
-| 2026-08-23 | AI | AT-12 | Reject AI rename `user experience` | Erases sensory specificity | C1.1 |
-| 2026-08-23 | Themes | AT-13 | Split manual “tools and risk” into T2 and T5 | Co-occurrence showed tool-as-probe vs trust-as-assemblage | Theme map |
-| 2026-08-23 | Themes | AT-14 | Rename T2 to *Conditional visualization* | C2.4 and T1 overlap made “tools help” false | T2 |
-| 2026-08-23 | Themes | AT-15 | Discard `digital natives vs others` | Age_band filter showed mixed practices; binary was researcher theory | Discarded |
-| 2026-08-24 | Themes | AT-16 | Keep brand-without-touch shopper as T1 negative case | She substitutes brand for touch; she does not abolish the gap | T1 boundary |
-| 2026-08-24 | Reflexive | AT-17 | Re-read haptic codes first | Outsider researcher over-notices tools, under-hears fabric | T1 |
-| 2026-08-24 | Reflexive | AT-18 | Treat AI summaries that sound like blog copy as warnings | AI flattening risk (Morgan, 2023) | Whole analysis |
-| 2026-08-25 | Write-up | AT-19 | Synthesis written from theme memos, not AI draft | Lester et al. (2020): write-up is analysis | Step 4 |
-| 2026-08-25 | Write-up | AT-20 | Export codebook v3 + snippet inventory | External confirmability copy | Appendices B–C |
-
-**AI decision sub-log (M-AI)**
-
-| Prompt (short) | Suggestion | Researcher action |
-|---|---|---|
-| Summarize FG-EDI vs inquiries | Listed price, delivery, photos | Kept; added haptic language AI under-weighted |
-| Suggest initial codes | UX, satisfaction, engagement | Rejected labels; kept as a *warning list* |
-| Apply v2 to FG-MAN-1 | 11 new snippets | 7 accept, 3 edit, 1 reject (moderator) |
-| Subcodes for Visualization | Zoom vs video vs color vs “AR future” | First three accepted; “AR future” rejected (not in talk) |
-| What challenges T2? | Brand-loyal buyer who skips video | Used in T1/T5, not as a kill of T2 |
-| Are T2 and T5 the same? | Offered a merge | Rejected; different organizing concepts |
+| Week 5 | Design | AT-01 | Generic qualitative + thematic analysis | Percy et al. (2015); Aronson (1994) | Whole project |
+| Week 5 | Design | AT-02 | Two inquiries: experience + visualization | Assignment + Cano (2015) sample | Coding filters |
+| 2026-08-30 | Prepare | AT-20 | Import 3 consumer PDFs + Shoogleit + DELVE notes into project 46372 | Shoogleit as stimulus; notes as method file | Corpus |
+| 2026-08-30 | Coding | AT-21 | First-cycle codes including speaker IDs and Buyer types | Familiarization; constant comparison | 138 snippets |
+| 2026-08-30 | Coding | AT-22 | Export codebook v1 (90 codes) | Baseline | `…Codes.numbers` |
+| 2026-08-30 | Coding | AT-23 | Add Buyer and Retailer parents; recode pictures | *Online Picture* 6→11 | `…Codes(1).numbers` (119) |
+| 2026-08-30 | Retrieval | AT-24 | Export snippets, Code×Code, Code×Transcript, Code×Descriptor, alignment DOCX | Competency 4 audit | `assignments/delve-exports/` |
+| 2026-08-30 | Themes | AT-25 | Intertwine into Themes A–E; park speaker IDs and CAQDAS/GT codes | Braun & Clarke: a code pile is not a theme | This paper |
+| 2026-08-30 | Themes | AT-26 | Keep Alex non-browser; keep “Sometimes.” from carrying Theme A | Negative case; thin snippet | Theme C / A |
+| 2026-08-30 | Reflexive | AT-27 | Empty descriptions and descriptor-matrix gap named | Next Delve edit before final courseroom polish | Codebook |
+| 2026-08-30 | Write-up | AT-28 | Synthesis written from snippet URLs, not from the DELVE note file | Lester et al. (2020) | Step 4 |
 
 ---
 
 # APPENDIX B  
-## Theme map (Delve nest)
+## Live nest (later export) — analytic vs parked
 
 ```text
-BMGT8044-SDS-Online-Fashion
-├── T1 Tactile gap
-│   ├── C1.1 Cannot-feel
-│   ├── C1.2 Quality doubt
-│   └── C1.3 Drape/weight
-├── T2 Conditional visualization
-│   ├── C2.1 Zoom/detail
-│   ├── C2.2 Motion/drape view
-│   ├── C2.3 Color fidelity
-│   └── C2.4 Tool skepticism
-├── T3 Fit and the digital body
-│   ├── C3.1 Size inconsistency
-│   ├── C3.2 Model/mannequin mismatch
-│   └── C3.3 Try-on hunger
-├── T4 Browse-pleasure / buy-caution
-│   ├── C4.1 Leisure browsing
-│   ├── C4.2 Convenience
-│   └── C4.3 Purchase hesitation
-├── T5 Trust assemblage
-│   ├── C5.1 Photo authenticity
-│   ├── C5.2 Reviews as proxy touch
-│   ├── C5.3 Brand as insurance
-│   └── C5.4 Returns as safety net
-└── Parked (off-inquiry)
+Buyer                          → feeds Themes C, E, F (do not report as 14 findings)
+Retailer                       → feeds Theme E
+Just need pictures (5)         → Theme A
+Online Picture (11)            → Theme A
+  Looks - Presentation (3)
+On Maniquen (5)                → Theme A
+Online - Sizing Irregularities → Theme B
+Sizing / Try at Home / 2 sizes → Theme B
+Online Issues - Returns        → Theme B
+Shopping Cart Action / NON-Purchases / Purchases → Theme C
+Browsing Online (9)            → Theme C
+When Do you Shop               → Theme D
+  Favorite Site (8), Sales (5), Email time, Evening, Weekend, Travel
+CPU/MOBILE                     → Theme D
+Delivery / free shipping       → Theme D
+Shoogleit_ADA (2)              → Theme A stimulus talk
+Participants / Claire / Joan…  → PARK: move to descriptors
+CAQDAS / Grounded Theory / Narrative Analysis / Code / theory / Codebook
+                               → PARK: researcher memos on transcript 352479
 ```
 
 ---
 
 # APPENDIX C  
-## Snippet inventory template (replace reconstructions with live IDs)
+## Snippet inventory (live IDs)
 
-| Theme | Code | Module | Speaker | Delve snippet ID | First five words | Notes |
-|---|---|---|---|---|---|---|
-| T1 | C1.1 | FG-EDI | P__ | snip-___ | On the high street… | Reconstruction; replace |
-| T1 | C1.2 | FG-MAN-1 | P__ | snip-___ | It looks expensive on… | Reconstruction; replace |
-| T2 | C2.1 | FG-MAN-1 | P__ | snip-___ | If I can zoom… | Reconstruction; replace |
-| T2 | C2.2 | FG-MAN-2 | P__ | snip-___ | The moving one is… | Stimulus in view |
-| T2 | C2.3 | FG-EDI | P__ | snip-___ | They can show me… | Reconstruction; replace |
-| T3 | C3.1 | FG-MAN-2 | P__ | snip-___ | I’m a twelve in… | Reconstruction; replace |
-| T3 | C3.2 | FG-EDI | P__ | snip-___ | She is built like… | Reconstruction; replace |
-| T4 | C4.1 | FG-MAN-1 | P__ | snip-___ | I can lose an… | Reconstruction; replace |
-| T4 | C4.2 | FG-EDI | P__ | snip-___ | It’s easy when the… | Reconstruction; replace |
-| T5 | C5.2 | FG-MAN-2 | P__ | snip-___ | If five women say… | Reconstruction; replace |
-| T5 | C5.3 | FG-MAN-1 | P__ | snip-___ | I’ll risk it on… | Reconstruction; replace |
+| Theme | Code | Module | Speaker | Snippet ID | URL |
+|---|---|---|---|---|---|
+| A | Online Picture / Fashions | EDI | Ola | 7938909 | https://app.delvetool.com/transcripts/352758?snippet=7938909 |
+| A | Online Picture / Looks | EDI | (size 14 / stick-like) | 7938912 | https://app.delvetool.com/transcripts/352758?snippet=7938912 |
+| A | Just need pictures | EDI | Piotr | 7938900 | https://app.delvetool.com/transcripts/352758?snippet=7938900 |
+| A | Just need pictures | JAN | Chantelle (360) | 7938875 | https://app.delvetool.com/transcripts/352757?snippet=7938875 |
+| A | On Maniquen | JAN | Elaine | 7923000 | https://app.delvetool.com/transcripts/352757?snippet=7923000 |
+| A | On Maniquen | JAN | (M&S moving models) | 7938872 | https://app.delvetool.com/transcripts/352757?snippet=7938872 |
+| B | Online Issues – Returns | JAN | (two sizes) | 7923129 | https://app.delvetool.com/transcripts/352757?snippet=7923129 |
+| B | Sizing Irregularities | JAN | (hanging at the back) | 7938129 | https://app.delvetool.com/transcripts/352757?snippet=7938129 |
+| C | Browsing Online | JAN | (own pace) | 7922903 | https://app.delvetool.com/transcripts/352757?snippet=7922903 |
+| C | Cart NON-Purchases | JAN | Elaine | 7923040 | https://app.delvetool.com/transcripts/352757?snippet=7923040 |
+| C | email/online shopper | EDI | Alex | 7922806 | https://app.delvetool.com/transcripts/352758?snippet=7922806 |
+| D | CPU/MOBILE | JUL | Laura (phone sites) | — | Manchester July transcript 352756 |
+| D | Liking Delivery | JUL | Karen | 7937942 | https://app.delvetool.com/transcripts/352756?snippet=7937942 |
+
+Full 138-row table: `assignments/delve-exports/Delvetool_Project-Snippets_OV_QUAL_ANALYSIS_d0f4__s0_t0.csv`.
 
 ---
 
 # APPENDIX D  
-## Screenshot and artifact shot list
+## Screenshot shot list (this project)
 
-Competency 4 requires screenshots of the analysis and the audit framework. Capture these from the live Delve project and insert them here before courseroom submission.
-
-| ID | Capture this | Ties to |
+| ID | Capture | Ties to |
 |---|---|---|
-| D1 | Project home with three transcripts and descriptor chips visible | Step 0 |
-| D2 | One transcript with highlights and codes in the right rail | Step 1 |
-| D3 | A code page (recommend C2.4 or C1.1) showing multi-module snippets | Step 2 |
-| D4 | Nested codebook (parents T1–T5) plus, if available, co-occurrence | Step 3 |
-| D5 | A memo (M-A11 or AT-13) and/or export dialog | Step 4 / audit |
-| D6 | AI Chat pane with a prompt and an accept/reject note | Groups 3.2, 4.2 |
-| D7 | This Appendix A table (or its spreadsheet twin) on screen | Audit framework |
-
-**File-naming:** `D1_project_descriptors.png` … `D7_audit_trail.png`.
+| D1 | Project 46372 home: 3 consumer PDFs + Shoogleit + DELVE | Step 0 |
+| D2 | Edinburgh transcript 352758 with *Online Picture* highlights | Step 1 |
+| D3 | Code page *Online Picture* (11 snippets) | Step 2 |
+| D4 | Nested codebook showing Buyer / Presented Items / When Do you Shop | Step 3 |
+| D5 | Code × Code matrix focused on *Online Picture* overlaps | Step 3 |
+| D6 | Code × Transcript row for *On Maniquen* (January only) | Cross-module test |
+| D7 | This Appendix A table on screen | Audit |
 
 ---
 
 # APPENDIX E  
-## Master growth table (all groups, one page)
+## Master growth table
 
-| Group | Criterion | Week 5 state | This paper | Growth in one line |
+| Group | Criterion | Week 5 | After live exports | Growth in one line |
 |---|---|---|---|---|
-| 3.1 | Strategy appropriateness | Named TA | Fit-tested, hybrid, alternatives rejected | From label to argument |
-| 3.2 | Delve / AI capabilities | Not evaluated | Functions + AI limits on this corpus | From silence to critique |
-| 3.3 | Rationale for Delve | Implied | Method, audit, in-project AI, parsimony | From brand to reasons |
-| 3.4 | Manual vs Delve outcomes | Not done | Tabulated deltas; T2/T5 as the difference | From assumption to evidence |
-| 3.5 | Researcher perspective | Invisible | Five documented shifts | From process to reflexivity |
-| 4.1 | Documented results | No results | Codebook, five themes, synthesis | From promise to findings |
-| 4.2 | Illustrated steps | Prose steps | Numbered Delve moves + worked examples | From citation to demonstration |
+| 3.1 | Strategy | Named TA | Unchanged fit argument; GT codes in file are parked | Strategy holds; file had drifted toward GT labels |
+| 3.2 | Delve / AI | Not evaluated | Functions evidenced by 5 export types | Capability is now *this* project |
+| 3.3 | Rationale | Implied | Exportable matrices and snippet URLs are the reason | Auditability shown |
+| 3.4 | Manual vs Delve | Not done | 90 → 119 codes; Picture 6→11 | Countable |
+| 3.5 | Perspective | Invisible | Pictures as work; cart as changing room; Alex/Lindsey | Shifts cited to snippets |
+| 4.1 | Results | None | Themes A–E from live codes | Findings are export-backed |
+| 4.2 | Steps | Prose | Walk-through on snip 7938909 | Demonstration |
 
 ---
 
 ## References
 
-Aronson, J. (1994). A pragmatic view of thematic analysis. *The Qualitative Report, 2*(1), 1–3. https://doi.org/10.46743/2160-3715/1995.2069
+Aronson, J. (1994). A pragmatic view of thematic analysis. *The Qualitative Report, 2*(1), 1–3.
 
 Blázquez, M. (2014). Fashion shopping in multichannel retail: The role of technology in enhancing the customer experience. *International Journal of Electronic Commerce, 18*(4), 97–116. https://doi.org/10.2753/JEC1086-4415180404
 
 Braun, V., & Clarke, V. (2021). *Thematic analysis: A practical guide*. SAGE.
 
-Cano, M. B. (2015). *Consumer focus-group transcripts: Online fashion shopping and visualization* [Sample data set: Edinburgh, 12 June 2014; Manchester, 24 July 2014; Manchester, 19 January 2015]. Course sample data set.
+Cano, M. B. (2015). Consumer focus-group transcripts: Edinburgh, 12 June 2014; Manchester, 24 July 2014; Manchester, 19 January 2015 [Sample data set]. Course sample. Delve transcripts 352758, 352756, 352757.
 
 Delve. (n.d.). *Qualitative data analysis with Delve’s AI assistant*. https://delvetool.com/delve-ai
 
@@ -746,12 +680,10 @@ Lester, J. N., Cho, Y., & Lochmiller, C. R. (2020). Learning to do qualitative d
 
 Lincoln, Y. S., & Guba, E. G. (1985). *Naturalistic inquiry*. SAGE.
 
-Morgan, D. L. (2023). Exploring the use of artificial intelligence for qualitative data analysis: The case of ChatGPT. *International Journal of Qualitative Methods, 22*, 1–10. https://doi.org/10.1177/16094069231211248
+Morgan, D. L. (2023). Exploring the use of artificial intelligence for qualitative data analysis: The case of ChatGPT. *International Journal of Qualitative Methods, 22*, 1–10.
 
-Nowell, L. S., Norris, J. M., White, D. E., & Moules, N. J. (2017). Thematic analysis: Striving to meet the trustworthiness criteria. *International Journal of Qualitative Methods, 16*(1), 1–13. https://doi.org/10.1177/1609406917733847
+Padilla, S., & Chantler, M. (2011). *ShoogleIT.com: Engaging online with interactive objects*. Digital Engagement 2011, Newcastle, UK. (Stimulus; Delve file `cf_Shoogleit_ADA.pdf`.)
 
-Padilla, S., & Chantler, M. (2011). *ShoogleIT.com: Engaging online with interactive objects*. Digital Engagement 2011, Newcastle, UK.
+Percy, W. H., Kostere, K., & Kostere, S. (2015). Generic qualitative research in psychology. *The Qualitative Report, 20*(2), 76–85.
 
-Percy, W. H., Kostere, K., & Kostere, S. (2015). Generic qualitative research in psychology. *The Qualitative Report, 20*(2), 76–85. https://doi.org/10.46743/2160-3715/2015.2097
-
-Taylor, S. J., & Bogdan, R. (1998). *Introduction to qualitative research methods: A guidebook and resource* (3rd ed.). John Wiley & Sons.
+Taylor, S. J., & Bogdan, R. (1998). *Introduction to qualitative research methods* (3rd ed.). Wiley.

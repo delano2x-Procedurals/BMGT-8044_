@@ -1,6 +1,6 @@
 # Tables of Growth — Separated by Competency Group
 
-Each table belongs to one competency criterion. Week 5 = Data Analysis Practice 2 baseline. Revised = this Competency 3 and 4 submission.
+Live column = Delve project 46372 exports dated 30 August 2026 (90-code then 119-code codebook; 138 snippets).
 
 ---
 
@@ -10,85 +10,78 @@ Each table belongs to one competency criterion. Week 5 = Data Analysis Practice 
 
 | Growth dimension | Week 5 Data Analysis Practice 2 | Revised Competency 3 response | Growth demonstrated |
 |---|---|---|---|
-| Design–method alignment | Named “generic thematic analysis” without testing alternatives | Explicit fit tests; phenomenology, GT, Delphi, and content analysis rejected with reasons | Strategy is now *chosen*, not merely *named* |
-| Analytic logic | Four steps listed from Aronson / Taylor & Bogdan | Four steps retained and mapped onto Braun & Clarke (2021) plus Percy et al. (2015) hybrid/constant-comparison rules | Quality criteria added to each step |
-| Inductive vs theoretical | Implicitly inductive only | Hybrid: inductive for experience; theoretical sensitivity for visualization/risk; leftover units kept | Prevents forcing data into the stimulus paper |
-| Unit of analysis | “Meaningful units” undefined | Meaning unit = a stretch of talk that answers an inquiry, including group uptake | Coding is now doable, not metaphorical |
-| Trustworthiness | Implied by citation | Parked data file, multi-module confirmation, theme-review rule | Dependability is designed in |
+| Design–method alignment | Named “generic thematic analysis” | Fit-tested; phenomenology, GT, Delphi, content analysis rejected | Strategy is *chosen* |
+| Analytic logic | Four steps listed | Mapped to Braun & Clarke (2021) and Percy et al. (2015) | Quality rules on each step |
+| Inductive vs theoretical | Implicitly inductive | Hybrid; leftovers kept | Stimulus not forced into themes |
+| Unit of analysis | Undefined | Talk that answers an inquiry, including group uptake | Coding is doable |
+| Trustworthiness | Implied | Parked method-note codes; multi-module confirmation | Dependability designed in |
 
 ### Group 3.2 — Capabilities of Delve (including AI)
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 3 response | Growth demonstrated |
+| Growth dimension | Week 5 | Live Delve revision | Growth demonstrated |
 |---|---|---|---|
-| Tool awareness | Delve not evaluated | Basic functions and AI functions inventoried against this corpus | Capability is now evidence-based |
-| AI stance | Absent | AI treated as peer debriefer and consistency aid, not coder-of-record | Ethical and methodological control named |
-| Function-to-step link | Steps described on paper | Each Delve function mapped to a thematic-analysis move | Software is in the method, not beside it |
-| Limits | Not discussed | AI misses interaction, over-smooths, over-applies tidy codes | Evaluation is critical, not promotional |
-| Comparison class | None | Delve vs general chatbots (no persistent codebook, no snippet link) | Rationale for *this* AI, not “AI in general” |
+| Tool awareness | Not evaluated | Five export types from project 46372 | Evidence-based |
+| AI / notes | Absent | DELVE transcript 352479 parked as method notes | Control named |
+| Function-to-step link | Paper only | Import, nest, snippet URL, three matrices | Software inside the method |
+| Limits | Not discussed | Empty descriptions; speaker-as-code; empty descriptor matrix | Critical |
+| Comparison class | None | Delve vs generic chatbot (persistent codebook + snippet link) | This AI, not AI-in-general |
 
 ### Group 3.3 — Rationale for selecting Delve
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 3 response | Growth demonstrated |
+| Growth dimension | Week 5 | Revised | Growth demonstrated |
 |---|---|---|---|
-| Tool choice | Implied future use of “a Delvetool” | Explicit selection criteria: method fit, audit, in-project AI, transfer, parsimony | Choice is justified, not assumed |
-| Alternatives | Not compared | Manual, spreadsheet, heavy CAQDAS, and generic LLM rejected with reasons | Rationale includes *why not* |
-| Role of AI in the choice | Not mentioned | In-project AI is a reason to choose Delve *and* a reason to constrain it | More mature technology rationale |
-| Dissertation horizon | Tapestry metaphor only | Same workspace logic named as reusable for later dissertation work | Course-to-dissertation bridge |
-| System of record | Analysis lived in prose | Delve is system of record; Word is the write-up | Clearer division of labor |
+| Tool choice | Implied | Method, audit, in-project AI, transfer, parsimony | Justified |
+| Alternatives | Not compared | Manual, sheet, heavy CAQDAS, generic LLM rejected | Includes why not |
+| System of record | Prose | Project 46372 + Numbers exports | Shareable trail |
 
-### Group 3.4 — Manual analysis versus Delve outcomes
+### Group 3.4 — Manual versus Delve outcomes
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 3 response | Growth demonstrated |
+| Growth dimension | Week 5 | Live Delve (30 Aug 2026) | Growth demonstrated |
 |---|---|---|---|
-| Comparison | Not performed | Same corpus, same strategy, two instruments, tabulated outcome deltas | Criterion actually answered |
-| Claim about software | None | Software changes retrieval and theme *boundaries*, not epistemology | Avoids the “computer found the themes” error |
-| Negative cases | Absent | One retained disconfirming shopper; one discarded crude age binary | Outcomes include what was *not* themed |
-| Evidence grain | Process language only | Counts of AI accept/edit/reject; co-occurrence observation | Difference is empirical |
-| Implication | — | Manual first pass kept; Delve is second-cycle discipline | Combined workflow, not replacement |
+| Comparison | Not performed | Manual vs 90-code vs 119-code export | Criterion answered |
+| Claim about software | None | *Online Picture* 6→11; Buyer/Retailer nest added | Empirical |
+| Negative cases | Absent | Alex non-browser snip 7922806 | Theme blocked |
+| Evidence grain | Process language | 138 snippets; 343 co-occurrence pairs; 36/23/70 by module | Countable |
+| Next revision | — | Descriptions; descriptors; park method codes | Growth includes unfinished work |
 
-### Group 3.5 — How analysis changed the researcher’s perspective
+### Group 3.5 — Researcher perspective
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 3 response | Growth demonstrated |
+| Growth dimension | Week 5 | Live Delve revision | Growth demonstrated |
 |---|---|---|---|
-| Stance on the topic | Neutral process description; tools implicitly helpful | Tools reframed as risk-work; confirmation ≠ information | Substantive change of mind, not just method growth |
-| Sample imagination | “Women 25–66” as one voice | Differentiated by module and age-band; age binary discarded | Perspective complexified |
-| Role of write-up | Cited Lester et al. | Experienced the write-up as a theme-changing step | Citation became practice |
-| Researcher role | Invisible | Outsider bias and AI-flattening named | Reflexivity is now analytic, not ceremonial |
-| Consumer model | Implicit deficit | Competence and workarounds centered | Ethical as well as analytic shift |
+| Stance | Tools implicitly helpful | Pictures as fit-work; 360 under *Just need pictures* | Change of mind |
+| Sample | One voice 25–66 | Joan/Elaine vs 25–30 on mannequins | Complexified |
+| Write-up | Cited Lester et al. | Speaker-codes demoted; themes A–E named | Practice |
+| Consumer model | Deficit | Alex, Lindsey, two-size orders, cart-as-changing-room | Competence |
 
 ---
 
 ## Competency 4
 
-### Group 4.1 — Document results using Delve functions
+### Group 4.1 — Document results
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 4 response | Growth demonstrated |
-|---|---|---|---|
-| Results | None; process only | Five themes, 17 child codes, synthesis answering both inquiries | Criterion met |
-| Excerpts | Promised (“confirming excerpts”) | Each theme has anchored talk and a Delve retrieval path | Step 2 finally done |
-| Codebook | Absent | v3 nested codebook with definitions and exclusions | Replicable |
-| Software use | Not shown | Every applicable basic function mapped to a result | Not a feature tour—an analysis |
-| Stimulus boundary | Mentioned | Enforced in project setup and in T2 coding rules | Cleaner corpus |
-| AI in results | Absent | Accept/edit/reject counts; AI-lump of browse vs buy corrected | Transparent |
+| Growth dimension | Week 5 | Invented T1–T5 draft | Live Delve revision | Growth demonstrated |
+|---|---|---|---|---|
+| Results | None | Five reconstructed themes | Six themes from exported codes | Real project |
+| Excerpts | Promised | Reconstructions | Snippet URLs (Ola 7938909; size-14 7938912; 360 7938875; Elaine cart 7923040) | Step 2 done |
+| Codebook | Absent | Parallel invented nest | 119-code nest, then intertwined | Honest |
+| Stimulus | Mentioned | Excluded by rule | Imported; 0 in-PDF snippets | Boundary evidenced |
 
-### Group 4.2 — Illustrate the steps using Delve functions
+### Group 4.2 — Illustrate steps
 
-| Growth dimension | Week 5 Practice 2 | Revised Competency 4 response | Growth demonstrated |
-|---|---|---|---|
-| Steps | Four steps in prose | Four steps + prepare step, each with numbered Delve actions | Illustratable, not only citable |
-| Worked examples | None | `guessing` → `Cannot-feel`; coat/weight multi-code; T2 rename | Reader can see the moves |
-| Method crosswalk | Aronson / Taylor & Bogdan only | Mapped to Braun & Clarke (2021) and Percy et al. (2015) | Steps are scholarly, not software-led |
-| AI placement | Absent | AI only after human familiarization; review rules in Step 2 | Responsible illustration |
-| Screenshot plan | Not specified | Shot list D1–D5 tied to steps (Appendix D) | Assignment artifact requirement met in structure |
+| Growth dimension | Week 5 | Prior draft | Live revision | Growth demonstrated |
+|---|---|---|---|---|
+| Steps | Prose | Hypothetical clicks | Project 46372, transcript IDs, snippet IDs | Illustratable |
+| Worked examples | None | Reconstructed | Ola ASOS; size-14; thin “Sometimes.” flagged | Real moves |
+| Screenshot plan | None | D1–D7 | Matched to this project | Appendix D |
 
 ### Master one-page view
 
-| Group | Criterion | Week 5 state | This paper | Growth in one line |
-|---|---|---|---|---|
-| 3.1 | Strategy appropriateness | Named TA | Fit-tested, hybrid, alternatives rejected | From label to argument |
-| 3.2 | Delve / AI capabilities | Not evaluated | Functions + AI limits on this corpus | From silence to critique |
-| 3.3 | Rationale for Delve | Implied | Method, audit, in-project AI, parsimony | From brand to reasons |
-| 3.4 | Manual vs Delve outcomes | Not done | Tabulated deltas; T2/T5 as the difference | From assumption to evidence |
-| 3.5 | Researcher perspective | Invisible | Five documented shifts | From process to reflexivity |
-| 4.1 | Documented results | No results | Codebook, five themes, synthesis | From promise to findings |
-| 4.2 | Illustrated steps | Prose steps | Numbered Delve moves + worked examples | From citation to demonstration |
+| Group | Week 5 | After live exports | Growth in one line |
+|---|---|---|---|
+| 3.1 | Named TA | Fit argument held; GT labels parked | Strategy holds |
+| 3.2 | Silence | Five export types | Capability is this project |
+| 3.3 | Implied | Matrices + snippet URLs | Auditability shown |
+| 3.4 | Not done | 90→119; Picture 6→11 | Countable |
+| 3.5 | Invisible | Pictures as work; cart as changing room | Shifts cited to snippets |
+| 4.1 | None | Themes A–E | Export-backed findings |
+| 4.2 | Prose | Walk-through on snip 7938909 | Demonstration |
