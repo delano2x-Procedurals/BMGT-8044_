@@ -1,0 +1,19 @@
+theme_id,theme_name,code_id,code_name,definition,inclusion,exclusion,inquiry
+T1,Tactile gap,C1.1,Cannot-feel,Talk about missing hand or fabric knowledge when shopping online,Mentions touch fabric feel pinch cloth hand quality-by-touch,General website complaints with no sensory content,Central
+T1,Tactile gap,C1.2,Quality doubt,Suspected cheapness pilling sheerness or poor make inferred from the screen,Quality inferences from images or past deliveries,Price complaints with no quality inference,Central
+T1,Tactile gap,C1.3,Drape/weight,How a garment will hang move or weigh on a body,Weight drape hang movement of cloth,Pure color talk,Central
+T2,Conditional visualization,C2.1,Zoom/detail,Close-up stitch weave lining or fabric detail tools,Zoom enlarge close-up weave stitch lining,360 video or spin views,Complementary
+T2,Conditional visualization,C2.2,Motion/drape view,Video spin or interactive movement including Padilla-Chantler type stimulus,Moving image interactive object shoogle spin video,Still enlargement only,Complementary
+T2,Conditional visualization,C2.3,Color fidelity,Screen color versus real-world color,Color mismatch lighting on screen dye,In-store lighting talk,Complementary
+T2,Conditional visualization,C2.4,Tool skepticism,Looks good but still not enough; calibrated remainder of doubt,Praise plus leftover uncertainty; not enough,Total rejection of online shopping,Complementary
+T3,Fit and the digital body,C3.1,Size inconsistency,Size labels do not travel across brands,Size 12 vs 14; charts fail,Body-shame talk with no purchase link,Central
+T3,Fit and the digital body,C3.2,Model/mannequin mismatch,Sample body is not my body,Hanger body model shape mannequin,Aesthetic comments on models with no fit claim,Central
+T3,Fit and the digital body,C3.3,Try-on hunger,Need to wear it or use the store as a fitting room,Try on order two sizes inspect in store,General high-street preference with no fit reason,Central
+T4,Browse-pleasure / buy-caution,C4.1,Leisure browsing,Looking as entertainment or inspiration,Lose an hour looking idea shopping,Purchase-decision talk,Central
+T4,Browse-pleasure / buy-caution,C4.2,Convenience,Time delivery hours childcare work,Kids in bed late night delivery,Price-only talk,Central
+T4,Browse-pleasure / buy-caution,C4.3,Purchase hesitation,Cart wait abandon think-about-it,Not ready to pay; delayed buy,Technical checkout failures,Central
+T5,Trust assemblage,C5.1,Photo authenticity,Cropped filtered too-styled mannequin tricks,Fake real styled cropped,Visualization feature requests (code in T2),Complementary
+T5,Trust assemblage,C5.2,Reviews as proxy touch,Other women’s fit or fabric comments as evidence,Reviews that mention fit fabric pills,Star ratings with no content,Central
+T5,Trust assemblage,C5.3,Brand as insurance,Known retailer reduces the bet,I’ll risk it on a known name,Loyalty talk with no risk content,Central
+T5,Trust assemblage,C5.4,Returns as safety net,Returns make the channel usable and also exhausting,Send it back; return labor,Delivery-logistics complaints only,Central
+PARK,Parked off-inquiry,P0,Parked,Interesting but off-question talk stored for re-evaluation,Moderator logistics; navigation gripes; non-shopping stories,Do not delete; do not theme,Neither

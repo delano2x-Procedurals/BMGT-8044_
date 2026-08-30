@@ -1,0 +1,21 @@
+date,stage,id,decision,rationale,scope
+2026-08-18,Design,AT-01,Generic qualitative + thematic analysis,Phenomenon is articulated experience not essence or theory (Percy et al. 2015),Whole project
+2026-08-18,Design,AT-02,Hybrid inductive / light-theoretical,Inquiries name visualization; literature names haptic gap; leftovers not forced,Complementary inquiry
+2026-08-18,Design,AT-03,Padilla and Chantler 2011 = stimulus only,Prevents coding a methods paper as lived experience,Corpus boundary
+2026-08-19,Prepare,AT-04,Descriptors: site date age_band module,Enables comparison without assuming homogeneity of women 25-66,All transcripts
+2026-08-19,Prepare,AT-05,Human familiarization before AI Chat,Avoid AI-generic retail themes colonizing first impressions (Morgan 2023),Step 0
+2026-08-20,Coding,AT-06,First-cycle in vivo-leaning codes,Keep participant language (guessing pinch hanger),FG-EDI then others
+2026-08-21,Coding,AT-07,Merge cloth + fabric-hand into C1.1,Same meaning unit two labels; merge reduces false precision,T1
+2026-08-21,Coding,AT-08,Park navigation-only gripes,Interesting off-inquiry (Percy et al. 2015),Parked code
+2026-08-22,Coding,AT-09,Write inclusion/exclusion before AI apply,AI reads the opening of the description,Codebook v2
+2026-08-22,AI,AT-10,Apply Codes with AI on v2,Consistency pass across three modules,All transcripts
+2026-08-22,AI,AT-11,23 AI snippets: 14 accept 6 edit 3 reject,Rejects: delivery-map zoom; UX label; one moderator line,Step 2
+2026-08-23,AI,AT-12,Reject AI rename user experience,Erases sensory specificity,C1.1
+2026-08-23,Themes,AT-13,Split manual tools-and-risk into T2 and T5,Co-occurrence showed tool-as-probe vs trust-as-assemblage,Theme map
+2026-08-23,Themes,AT-14,Rename T2 to Conditional visualization,C2.4 and T1 overlap made tools-help false,T2
+2026-08-23,Themes,AT-15,Discard digital natives vs others,Age_band filter showed mixed practices; binary was researcher theory,Discarded
+2026-08-24,Themes,AT-16,Keep brand-without-touch shopper as T1 negative case,She substitutes brand for touch; she does not abolish the gap,T1 boundary
+2026-08-24,Reflexive,AT-17,Re-read haptic codes first,Outsider researcher over-notices tools under-hears fabric,T1
+2026-08-24,Reflexive,AT-18,Treat AI blog-copy summaries as warnings,AI flattening risk (Morgan 2023),Whole analysis
+2026-08-25,Write-up,AT-19,Synthesis written from theme memos not AI draft,Lester et al. 2020: write-up is analysis,Step 4
+2026-08-25,Write-up,AT-20,Export codebook v3 + snippet inventory,External confirmability copy,Appendices
