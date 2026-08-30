@@ -1,0 +1,59 @@
+theme_id,theme_name,central_organizing_concept,meaning_unit_code,n_snippets,delve_action
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,Online Picture,11,Nest under Theme A
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,Just need pictures,5,Nest under Theme A
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,On Maniquen,5,Nest under Theme A
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,Looks - Presentation,3,Nest under Theme A
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,Fashions,4,Nest under Theme A (also feeds E)
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,Shoogleit_ADA,2,Nest under Theme A (stimulus talk)
+A,Pictures do the work of the missing garment,Visualization is judged as a better picture of cloth and cut,Retailer Presentations,1,Nest under Theme A
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Online - Sizing Irregularities,6,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Sizing,2,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Sizing - Bigger,2,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Purchase 2 sizes,1,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Sizing Try at Home,3,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Sizing NO Fit- Return,1,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Sizing Fit YES - Keep,2,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen, Online Issues - Returns,5,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen, Online return Issue,2,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,difficult to return item,1,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,REturn if not liked,2,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Online Return Issues/Sizing,2,Nest under Theme B
+B,Sizing is irregular; returns finish the job,Fit cannot be closed on screen,Worst shopping experience,1,Nest under Theme B
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying, Browsing Online,9,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Shopping Cart Action,3,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Shopping Cart NON-Purchases,5,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Shopping Cart Purchases,2,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Purchases for Ideas,3,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Buyer - Inspirational Shopper,1,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Buyer - Fashion Conscious,3,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Buyer - Follows online Influences,2,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Catalogue - No- online best,3,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,email/online shopper,4,Nest under Theme C
+C,Browsing and the cart are leisure; paying is optional,Looking is not buying,Minimal Shopper,2,Nest under Theme C
+D,Convenience is device time and delivery,When and how the channel is used, When Do you Shop,1,Create as Theme D parent already exists; keep children
+D,Convenience is device time and delivery,When and how the channel is used,CPU/MOBILE,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Favorite Site Shopping,8,Nest under Theme D (also feeds A)
+D,Convenience is device time and delivery,When and how the channel is used,Sales Shopping,5,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,During Email/Online Time,4,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Evening Shopper,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Weekend Shopping,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Day time Shopper,1,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Traveling Shopper,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,At home,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,On the Road,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Shopping from Home Delivery,4,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Liking Delivery,4,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,free shipping,3,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,recieving fast/next day,2,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,How to Shop,1,Nest under Theme D
+D,Convenience is device time and delivery,When and how the channel is used,Shopping for Occasion,1,Nest under Theme D
+E,Retailer vision of the 50-year-old body does not match,Brands miss the older fashionable body,Buyer - Clothing Vision for 50yr old Women,1,Nest under Theme E
+E,Retailer vision of the 50-year-old body does not match,Brands miss the older fashionable body,Retailer - Vision for 50 year old Women,2,Nest under Theme E
+E,Retailer vision of the 50-year-old body does not match,Brands miss the older fashionable body,Buyer - Generation Wear,2,Nest under Theme E
+E,Retailer vision of the 50-year-old body does not match,Brands miss the older fashionable body,Retailer - Generation Clothing,2,Nest under Theme E
+E,Retailer vision of the 50-year-old body does not match,Brands miss the older fashionable body,Buyer - Fashion Likes,2,Nest under Theme E
+PARK,Not a theme,Speaker ID or method memo,Participants and all Claire/Joan/module children,0,Move to descriptors
+PARK,Not a theme,Researcher method notes,CAQDAS,5,Park
+PARK,Not a theme,Researcher method notes, Grounded Theory,2,Park
+PARK,Not a theme,Researcher method notes,Narrative Analysis,3,Park
+BOUNDARY,Sits on two themes,Pictures are not enough for new items,Buyer - Wants to go to Store to Touch Item First.,2,Keep visible under A; memo the C link
